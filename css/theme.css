@@ -1,0 +1,19 @@
+.dark {
+  --surface: #202020;
+  --input: #252525;
+  --bg: #171717;
+  --ink: #f5f5f5;
+  --muted: #aaa;
+  --line: #383838;
+  --pink: #432326;
+}
+.dark thead,
+.dark .tabs button {
+  background: #303030;
+}
+.dark .tabs button.active {
+  background: var(--red);
+}
+.dark img:not(.profile img):not(.brand img):not(.tagline) {
+  filter: brightness(0.8) invert(0.7);
+}

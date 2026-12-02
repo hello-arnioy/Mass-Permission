@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mass Permission · Popular Travels</title>
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/table.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/permissions.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brandnav">
+        <button class="mobilemenu btn textbtn" id="mobileMenu" aria-label="Open permission library">
+          ☰
+        </button>
+        <div class="brand">
+          <img src="assets/brand/popular.svg" width="92" height="24" alt="Popular" /><img
+            class="tagline"
+            src="assets/brand/travels-and-tours.svg"
+            width="94"
+            height="6"
+            alt="Travels & Tours"
+          />
+        </div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <span>Configuration</span><img src="assets/icons/breadcrumb-chevron.svg" alt="" /><span
+            >Mass Permission</span
+          ><img src="assets/icons/chevron-right.svg" alt="" /><b id="crumb">Search &amp; book</b>
+        </nav>
+      </div>
+      <div class="account">
+        <button id="currency" class="btn textbtn" aria-label="Currency">BDT</button
+        ><button class="iconbutton" id="language" aria-label="Language: English">
+          <img src="assets/icons/english-flag.svg" alt="English" /></button
+        ><button class="btn" id="support">
+          <img src="assets/icons/contact-support.svg" width="20" height="20" alt="" /><span
+            class="supporttext"
+            >Contact support</span
+          ></button
+        ><button class="iconbutton" id="theme" aria-label="Switch colour theme">
+          <img src="assets/icons/theme.svg" alt="" /></button
+        ><button class="iconbutton" id="notifications" aria-label="Notifications">
+          <img src="assets/icons/notifications.svg" alt="" /></button
+        ><button class="profile" id="profile" aria-label="Open account">
+          <img src="assets/images/profile.png" alt="Profile" />
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside id="sidebar">
+        <div>
+          <h2 class="side-title">Permission library</h2>
+          <p>Choose what people can do.</p>
+        </div>
+        <label class="search"
+          ><img src="assets/icons/search.svg" alt="" /><input
+            id="permissionSearch"
+            placeholder="Find a permission..."
+            aria-label="Find a permission"
+          /><kbd><img src="assets/icons/command-key.svg" alt="Command" />K</kbd></label
+        >
+        <div class="tabs" role="tablist" aria-label="Permission categories">
+          <button data-cat="gds" role="tab" class="active">GDS</button
+          ><button data-cat="general" role="tab">General</button
+          ><button data-cat="sensitive" role="tab">Sensitive</button>
+        </div>
+        <div id="systemWrap">
+          <label class="field-label" for="system">Booking system</label
+          ><select id="system" class="field system">
+            <option>Amadeus</option>
+            <option>Travelport</option>
+            <option>Turkish Airlines</option>
+            <option>Flydubai</option>
+            <option>Air Arabia</option>
+          </select>
+        </div>
+        <nav class="menu" id="menu" aria-label="Permission groups"></nav>
+        <button class="link" id="unusedToggle">Show unused permissions</button>
+        <div class="help">
+          <h3><img src="assets/icons/help.svg" alt="" />Need help?</h3>
+          <p>Set the right access for your team.</p>
+          <button class="link" id="guide">How permissions work</button>
+        </div>
+      </aside>
+      <main>
+        <div class="pageheading">
+          <div>
+            <h1 id="title">Search &amp; book</h1>
+            <p id="description">Manage each person’s booking and fare access.</p>
+          </div>
+          <button class="updated" id="refresh">
+            <img src="assets/icons/refresh.svg" alt="" /><span id="updated"
+              >Last updated 5 min ago</span
+            >
+          </button>
+        </div>
+        <section class="card" aria-label="People permissions">
+          <div class="filters">
+            <label class="search"
+              ><img src="assets/icons/search.svg" alt="" /><input
+                id="peopleSearch"
+                type="search"
+                placeholder="Search people or offices..."
+                aria-label="Search people or offices"
+            /></label>
+            <div class="filtergroup">
+              <select id="peopleFilter" class="field" aria-label="Filter people">
+                <option value="all">Everyone</option>
+                <option value="edited">Edited people</option>
+                <option value="attention">Needs attention</option>
+                <option value="restricted">Restricted access</option>
+                <optgroup label="Office">
+                  <option value="office">My office</option>
+                  <option value="company">Company offices</option>
+                  <option value="agency">Agency offices</option>
+                </optgroup></select
+              ><select id="accessFilter" class="field" aria-label="Filter booking access">
+                <option value="all">Booking access: All</option>
+                <option value="0">No access</option>
+                <option value="1">Search flights</option>
+                <option value="2">Search + Confirm details</option>
+                <option value="3">Full booking</option>
+              </select>
+              <div class="sortfield">
+                <select id="sort" class="field" aria-label="Sort people">
+                  <option value="az">Sort: Name A–Z</option>
+                  <option value="za">Sort: Name Z–A</option>
+                  <option value="office">Sort: Office</option>
+                  <option value="attention">Needs attention first</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="bulkbar" id="bulkbar" hidden>
+            <b id="selectionCount"></b><button class="btn" id="bulkEdit">Edit access</button
+            ><button class="link" id="clearSelection">Clear selection</button>
+          </div>
+          <div
+            class="tablewrap"
+            tabindex="0"
+            role="region"
+            aria-label="Permission table. Scroll horizontally on smaller screens."
+          >
+            <table>
+              <colgroup id="cols"></colgroup>
+              <thead id="tablehead"></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <div class="empty" id="empty" hidden>
+            <h3>No people found</h3>
+            <p>Try a different name, office or filter.</p>
+            <button class="btn" id="clearFilters">Clear filters</button>
+          </div>
+          <div class="pagination">
+            <span id="resultCount"></span>
+            <div class="pages" id="pages"></div>
+            <label class="perpage"
+              >Per page<select class="field" id="perPage" aria-label="People per page">
+                <option>8</option>
+                <option>16</option>
+                <option>24</option>
+              </select></label
+            >
+          </div>
+        </section>
+        <section class="savebar" aria-label="Pending changes">
+          <div>
+            <h3 id="changeCount" aria-live="polite"></h3>
+            <p id="saveHint"></p>
+          </div>
+          <div class="saveactions">
+            <button class="btn textbtn" id="discard">Discard</button
+            ><button class="btn primary" id="review">Review changes (2)</button>
+          </div>
+        </section>
+        <div class="demofoot">
+          <span>Interactive preview · Changes save in this browser only.</span
+          ><button id="reset">Reset example</button>
+        </div>
+      </main>
+    </div>
+    <dialog id="modal" aria-labelledby="modalTitle">
+      <div class="modalhead">
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalSubtitle"></p>
+        </div>
+        <button class="close" id="closeModal" aria-label="Close dialog">×</button>
+      </div>
+      <div id="modalBody" class="modalbody"></div>
+      <div id="modalFoot" class="modalfoot"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script defer src="js/data/catalog.js"></script>
+    <script defer src="js/data/definitions.js"></script>
+    <script defer src="js/logic/dependencies.js"></script>
+    <script defer src="js/data/permission-items.js"></script>
+    <script defer src="js/data/people.js"></script>
+    <script defer src="js/logic/permission-engine.js"></script>
+    <script defer src="js/app/state.js"></script>
+    <script defer src="js/ui/render.js"></script>
+    <script defer src="js/ui/dialogs.js"></script>
+    <script defer src="js/actions/permission-actions.js"></script>
+    <script defer src="js/ui/review.js"></script>
+    <script defer src="js/ui/dependency-repair.js"></script>
+    <script defer src="js/ui/help.js"></script>
+    <script defer src="js/ui/bulk-edit.js"></script>
+    <script defer src="js/app/navigation.js"></script>
+    <script defer src="js/app/events.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+:root {
+  --red: #d42324;
+  --pink: #fde9ea;
+  --ink: #171717;
+  --muted: #737373;
+  --line: #f0f0f0;
+  --surface: #fff;
+  --bg: #fafafa;
+  --input: #fff;
+  --amber: #a16207;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    12px/20px Jakarta,
+    Arial,
+    sans-serif;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  background: transparent;
+  border: 0;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+input,
+select {
+  background: var(--input);
+}
+[hidden] {
+  display: none !important;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+h2 {
+  font-size: 18px;
+  line-height: 28px;
+}
+h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+p {
+  color: var(--muted);
+}
+img {
+  display: block;
+  flex-shrink: 0;
+}

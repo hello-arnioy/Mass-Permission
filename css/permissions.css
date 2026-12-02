@@ -1,0 +1,85 @@
+.menu-group-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+.restricted {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 14px;
+}
+.codes {
+  font: 11px/18px monospace;
+  overflow-wrap: anywhere;
+  padding: 8px 0;
+}
+details {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 11px;
+}
+summary {
+  cursor: pointer;
+}
+.sensitive-confirm {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 12px;
+}
+.sensitive-confirm .check {
+  margin-top: 2px;
+}
+.modalbody .diff span:first-child {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.modalbody .diff b {
+  flex-shrink: 0;
+}
+th {
+  white-space: normal;
+}
+th button {
+  font-weight: 500;
+  padding: 0;
+  line-height: 18px;
+}
+.tablewrap {
+  scrollbar-width: thin;
+}
+.switch:disabled {
+  opacity: 0.35;
+}
+#menu {
+  max-height: 420px;
+  overflow: auto;
+  flex-shrink: 1;
+}
+aside {
+  height: calc(100vh - 68px);
+  min-height: 700px;
+  position: sticky;
+  top: 0;
+}
+aside > .help {
+  flex-shrink: 0;
+}
+@media (max-width: 900px) {
+  aside {
+    height: auto;
+    min-height: 0;
+    position: static;
+  }
+  #menu {
+    max-height: 300px;
+  }
+}
+
+#unusedToggle {
+  font-size: 11px;
+  text-align: left;
+  margin-top: -20px;
+}

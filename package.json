@@ -1,0 +1,13 @@
+{
+  "name": "mass-permission-interactive",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Organized offline mass-permission UI with exact supplied source data",
+  "scripts": {
+    "check": "node scripts/check-project.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,132 @@
+@media (min-width: 1300px) {
+  main {
+    min-height: 956px;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 1250px) {
+  .crumbs {
+    font-size: 12px;
+    margin-left: 20px;
+  }
+  .account {
+    gap: 4px;
+  }
+  .filters {
+    flex-wrap: wrap;
+  }
+  .filters .search {
+    flex: 1;
+  }
+  .filtergroup {
+    flex-wrap: wrap;
+  }
+  .brand {
+    width: 220px;
+  }
+  .layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+  aside {
+    padding: 24px 16px;
+  }
+  main {
+    padding: 24px;
+  }
+  .top {
+    padding-right: 20px;
+  }
+}
+@media (max-width: 900px) {
+  .top {
+    height: auto;
+    min-height: 68px;
+    flex-wrap: wrap;
+  }
+  .crumbs {
+    display: none;
+  }
+  .brand {
+    border: 0;
+    width: auto;
+  }
+  .account .supporttext {
+    display: none;
+  }
+  .account .btn {
+    padding: 8px;
+  }
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mobilemenu {
+    display: inline-flex;
+  }
+  aside {
+    display: none;
+    border-bottom: 1px solid var(--line);
+  }
+  aside.open {
+    display: flex;
+  }
+  .help {
+    margin-top: 0;
+  }
+  .layout main {
+    padding: 20px 16px;
+    min-height: calc(100vh - 68px);
+  }
+  .savebar {
+    bottom: 0;
+  }
+  .updated {
+    font-size: 10px;
+  }
+  .filters {
+    padding: 12px;
+  }
+  .filtergroup {
+    gap: 8px;
+    width: 100%;
+  }
+  .filtergroup .field {
+    max-width: 100%;
+  }
+  .filters .search {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  .sortfield {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .pagination {
+    flex-wrap: wrap;
+    height: auto;
+  }
+  .perpage {
+    font-size: 12px;
+  }
+  .bulkbar {
+    flex-wrap: wrap;
+  }
+  .savebar {
+    flex-wrap: wrap;
+  }
+  .saveactions {
+    margin-left: auto;
+  }
+  .pageheading {
+    gap: 10px;
+  }
+  .demofoot {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .pageheading {
+    flex-wrap: wrap;
+  }
+}

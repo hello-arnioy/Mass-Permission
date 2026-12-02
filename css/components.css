@@ -1,0 +1,162 @@
+.savebar {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  padding: 12px 20px;
+  min-height: 68px;
+  gap: 20px;
+  position: sticky;
+  bottom: 16px;
+  z-index: 2;
+}
+.savebar h3 {
+  font-size: 14px;
+}
+.savebar p {
+  font-size: 12px;
+  line-height: 20px;
+  margin-top: 4px;
+}
+.savebar p.issue {
+  color: var(--amber);
+}
+.saveactions {
+  display: flex;
+  gap: 8px;
+}
+.bulkbar {
+  background: var(--pink);
+  padding: 10px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.bulkbar b {
+  margin-right: auto;
+}
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+.empty p {
+  margin: 8px 0 16px;
+}
+dialog {
+  border: 1px solid #e5e5e5;
+  padding: 0;
+  max-width: calc(100vw - 32px);
+  width: 560px;
+  max-height: 85vh;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 16px 80px #0002;
+  border-radius: 8px;
+}
+dialog::backdrop {
+  background: #0005;
+}
+.modalhead {
+  padding: 24px 24px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.modalhead p {
+  margin-top: 4px;
+}
+.close {
+  font-size: 24px;
+  width: 32px;
+  height: 32px;
+}
+.modalbody {
+  padding: 0 24px 24px;
+  overflow: auto;
+  max-height: 55vh;
+}
+.modalfoot {
+  padding: 16px 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.reviewperson {
+  border: 1px solid #e5e5e5;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+.reviewperson h3 {
+  margin-bottom: 8px;
+}
+.diff {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.old {
+  color: var(--muted);
+}
+.notice {
+  background: var(--pink);
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+.guideline {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.guideline p {
+  margin-top: 4px;
+}
+.formrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+}
+.formrow .field {
+  width: 210px;
+}
+.toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #171717;
+  color: white;
+  padding: 12px 20px;
+  box-shadow: 0 6px 30px #0002;
+  border-radius: 6px;
+  z-index: 10;
+  max-width: 90vw;
+}
+.toast button {
+  color: white;
+  text-decoration: underline;
+  margin-left: 16px;
+}
+.success {
+  color: #15803d !important;
+}
+.mobilemenu {
+  display: none;
+}
+.demofoot {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+}
+.demofoot button {
+  color: var(--muted);
+  text-decoration: underline;
+}

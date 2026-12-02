@@ -1,0 +1,24 @@
+@font-face {
+  font-family: Jakarta;
+  font-weight: 400;
+  src: url(../assets/fonts/plus-jakarta-sans-regular.ttf) format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: Jakarta;
+  font-weight: 500;
+  src: url(../assets/fonts/plus-jakarta-sans-medium.ttf) format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: Jakarta;
+  font-weight: 600;
+  src: url(../assets/fonts/plus-jakarta-sans-semibold.ttf) format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: Jakarta;
+  font-weight: 700;
+  src: url(../assets/fonts/plus-jakarta-sans-bold.ttf) format("truetype");
+  font-display: swap;
+}

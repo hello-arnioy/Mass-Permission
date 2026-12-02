@@ -1,0 +1,5045 @@
+{
+  "all": [
+    "1A_SEARCH_FLIGHT",
+    "1A_SEARCH_CALENDAR",
+    "1A_SEARCH_CONFIRM",
+    "1A_SEARCH_FARE_RULES",
+    "1A_SEARCH_UPSELL",
+    "1A_BOOKING_FLIGHT",
+    "1A_BOOKING_SEARCH",
+    "1A_BOOKING_RETRIVE",
+    "1A_BOOKING_UPDATE",
+    "1A_BOOKING_SPLIT",
+    "1A_BOOKING_REQUOTE",
+    "1A_BOOKING_CANCEL",
+    "1A_REBOOK_RESHOP",
+    "1A_REBOOK_QUOTE",
+    "1A_REBOOK_CONFIRM",
+    "1A_TICKET_QUOTE",
+    "1A_TICKET_ISSUE",
+    "NEXI_PAY_AND_ISSUE_TICKET",
+    "1A_TICKET_RESHOP",
+    "1A_TICKET_REISSUE",
+    "1A_TICKET_REFUND",
+    "1A_TICKET_VOID",
+    "1A_REPORT_SALES",
+    "1A_ORDER_CONFIRM",
+    "1A_ORDER_CREATE",
+    "1A_ORDER_ISSUE",
+    "1A_ORDER_RETRIEVE",
+    "1A_ORDER_CANCEL",
+    "1A_ORDER_VOID",
+    "1F_SEARCH_FLIGHT",
+    "1F_SEARCH_CALENDAR",
+    "1F_SEARCH_CONFIRM",
+    "1F_SEARCH_FARE_RULES",
+    "1F_BOOKING_FLIGHT",
+    "1F_BOOKING_RETRIVE",
+    "1F_BOOKING_UPDATE",
+    "1F_BOOKING_SPLIT",
+    "1F_BOOKING_REQUOTE",
+    "1F_BOOKING_CANCEL",
+    "1F_REBOOK_CONFIRM",
+    "1F_REBOOK_QUOTE",
+    "1F_REBOOK_RESHOP",
+    "1F_TICKET_ISSUE",
+    "1F_TICKET_RESHOP",
+    "1F_TICKET_REISSUE",
+    "1F_TICKET_CHANGE",
+    "1F_TICKET_REFUND",
+    "1F_TICKET_VOID",
+    "1F_INVOICE_MANUAL",
+    "TK_SEARCH_FLIGHT",
+    "TK_SEARCH_CALENDAR",
+    "TK_SEARCH_CONFIRM",
+    "TK_SEARCH_FARE_RULES",
+    "TK_BOOKING_FLIGHT",
+    "TK_BOOKING_SEARCH",
+    "TK_BOOKING_RETRIVE",
+    "TK_BOOKING_UPDATE",
+    "TK_BOOKING_SPLIT",
+    "TK_BOOKING_REQUOTE",
+    "TK_BOOKING_CANCEL",
+    "TK_REBOOK_RESHOP",
+    "TK_REBOOK_QUOTE",
+    "TK_REBOOK_CONFIRM",
+    "TK_TICKET_ISSUE",
+    "TK_TICKET_RESHOP",
+    "TK_TICKET_QUOTE",
+    "TK_TICKET_REISSUE",
+    "TK_TICKET_REFUND",
+    "TK_TICKET_VOID",
+    "TK_INVOICE_MANUAL",
+    "FZ_SEARCH_FLIGHT",
+    "FZ_SEARCH_CONFIRM",
+    "FZ_SEARCH_FARE_RULES",
+    "FZ_BOOKING_FLIGHT",
+    "FZ_BOOKING_RETRIVE",
+    "FZ_BOOKING_UPDATE",
+    "FZ_BOOKING_REQUOTE",
+    "FZ_BOOKING_CANCEL",
+    "FZ_ANCILLARY_BAGGAGE_ADD",
+    "FZ_ANCILLARY_MEAL_ADD",
+    "FZ_ANCILLARY_SEAT_ADD",
+    "FZ_BOOKING_ANCILLARY_REMOVE",
+    "FZ_TICKET_ISSUE",
+    "FZ_TICKET_VOID",
+    "G9_SEARCH_FLIGHT",
+    "G9_SEARCH_CONFIRM",
+    "G9_BOOKING_FLIGHT",
+    "G9_BOOKING_RETRIVE",
+    "G9_BOOKING_UPDATE",
+    "G9_ANCILLARY_BAGGAGE_ADD",
+    "G9_ANCILLARY_MEAL_ADD",
+    "G9_ANCILLARY_SEAT_ADD",
+    "G9_TICKET_ISSUE",
+    "BOOKING_RETRIEVE_OUTSIDE",
+    "USER_LIST",
+    "USER_VIEW",
+    "USER_CREATE",
+    "USER_UPDATE",
+    "USER_INACTIVE",
+    "USER_DELETE",
+    "USER_PASSWORD_RESET_EMAIL",
+    "USER_VIEW_AS",
+    "DEVICE_BLOCK_UNBLOCK",
+    "TWO_FACTOR_MANAGE",
+    "OFFICE_LIST",
+    "OFFICE_VIEW",
+    "OFFICE_CREATE",
+    "OFFICE_UPDATE",
+    "OFFICE_INACTIVE",
+    "OFFICE_DELETE",
+    "OFFICE_MARGIN",
+    "OFFICE_SEARCH_CONTROL",
+    "GDS_OFFICE_ASSIGN",
+    "GDS_OFFICE_CREATE",
+    "GDS_OFFICE_UPDATE",
+    "DOCUMENT_VIEW",
+    "DOCUMENT_UPLOAD",
+    "DOCUMENT_DOWNLOAD",
+    "DOCUMENT_UPDATE",
+    "DOCUMENT_DELETE",
+    "PROFILE_UPGRADE",
+    "PROFILE_REVIEW",
+    "AGREEMENT_VIEW",
+    "AGREEMENT_MANAGE",
+    "REPORT_BOOKING",
+    "REPORT_SEARCH",
+    "REPORT_ACTIVITY",
+    "REPORT_FARE_TIMELIMIT",
+    "REPORT_UPCOMING_DEPARTURE",
+    "REPORT_USER_ACTIVITY",
+    "REPORT_OFFICE_ACTIVITY",
+    "REPORT_DUPLICATE_BOOKING",
+    "REPORT_REQUEST",
+    "AIRLINE_VIEW",
+    "AIRLINE_CREATE",
+    "AIRLINE_UPDATE",
+    "AIRLINE_DELETE",
+    "AIRPORT_VIEW",
+    "AIRPORT_CREATE",
+    "AIRPORT_UPDATE",
+    "AIRPORT_DELETE",
+    "BANNER_VIEW",
+    "BANNER_CREATE",
+    "BANNER_STATUS",
+    "BANNER_PRIORITY",
+    "BANNER_DELETE",
+    "FOP_VIEW",
+    "FOP_CREATE",
+    "FOP_UPDATE",
+    "FOP_DELETE",
+    "FOP_SELECT",
+    "INVOICE_VIEW",
+    "INVOICE_CREATE",
+    "INVOICE_UPDATE",
+    "LIMIT_LIST",
+    "LIMIT_VIEW",
+    "LIMIT_CREATE",
+    "LIMIT_UPDATE",
+    "PAYMENTSLIP_LIST",
+    "PAYMENTSLIP_VIEW",
+    "PAYMENTSLIP_UPLOAD",
+    "PAYMENTSLIP_DELETE",
+    "PERMISSION_LIST",
+    "PERMISSION_VIEW",
+    "PERMISSION_ASSIGN",
+    "PERMISSION_UPDATE",
+    "ROLE_LIST",
+    "ROLE_VIEW",
+    "ROLE_CREATE",
+    "ROLE_UPDATE",
+    "ROLE_ASSIGN",
+    "ROLE_DELETE"
+  ],
+  "providers": {
+    "1A": "Amadeus",
+    "1A_NDC": "Amadeus NDC",
+    "1F": "Farelogix",
+    "TK": "Turkish Airlines (TKConnect)",
+    "FZ": "Flydubai",
+    "G9": "Air Arabia"
+  },
+  "sections": [
+    {
+      "id": "gds",
+      "name": "GDS",
+      "full": "GDS permissions",
+      "sub": "Flights, bookings and tickets, per booking system",
+      "color": "text-default-blue",
+      "icon": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z\"/></svg>"
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "full": "General permissions",
+      "sub": "Users, offices, reports and settings",
+      "color": "text-default-black",
+      "icon": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h10\"/></svg>"
+    },
+    {
+      "id": "sensitive",
+      "name": "Sensitive",
+      "full": "Sensitive permissions",
+      "sub": "Money, and who can change permissions",
+      "color": "text-bad",
+      "icon": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg>"
+    }
+  ],
+  "groups": [
+    {
+      "id": "1A",
+      "sec": "gds",
+      "name": "Amadeus"
+    },
+    {
+      "id": "1A_NDC",
+      "sec": "gds",
+      "name": "Amadeus NDC (airline offers)"
+    },
+    {
+      "id": "1F",
+      "sec": "gds",
+      "name": "Farelogix"
+    },
+    {
+      "id": "TK",
+      "sec": "gds",
+      "name": "Turkish Airlines (TKConnect)"
+    },
+    {
+      "id": "FZ",
+      "sec": "gds",
+      "name": "Flydubai"
+    },
+    {
+      "id": "G9",
+      "sec": "gds",
+      "name": "Air Arabia"
+    },
+    {
+      "id": "allgds",
+      "sec": "gds",
+      "name": "All booking systems"
+    },
+    {
+      "id": "gdsunused",
+      "sec": "gds",
+      "name": "Not in use yet",
+      "hidden": true
+    },
+    {
+      "id": "users",
+      "sec": "general",
+      "name": "Users"
+    },
+    {
+      "id": "offices",
+      "sec": "general",
+      "name": "Offices & agencies"
+    },
+    {
+      "id": "reports",
+      "sec": "general",
+      "name": "Reports"
+    },
+    {
+      "id": "reference",
+      "sec": "general",
+      "name": "Airlines, airports & banners"
+    },
+    {
+      "id": "legacy",
+      "sec": "general",
+      "name": "Unused old roles",
+      "hidden": true
+    },
+    {
+      "id": "money",
+      "sec": "sensitive",
+      "name": "Money & payments"
+    },
+    {
+      "id": "admin",
+      "sec": "sensitive",
+      "name": "Permissions"
+    }
+  ],
+  "flows": [
+    {
+      "id": "a_book",
+      "g": "1A",
+      "name": "Book a flight",
+      "steps": [
+        "1A_SEARCH_FLIGHT",
+        "1A_SEARCH_CONFIRM",
+        "1A_BOOKING_FLIGHT"
+      ],
+      "needs": []
+    },
+    {
+      "id": "a_rebook",
+      "g": "1A",
+      "name": "Change flights before ticketing",
+      "steps": [
+        "1A_REBOOK_RESHOP",
+        "1A_REBOOK_QUOTE",
+        "1A_REBOOK_CONFIRM"
+      ],
+      "needs": [
+        "1A_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "a_issue",
+      "g": "1A",
+      "name": "Issue a ticket",
+      "steps": [
+        "1A_TICKET_QUOTE",
+        "1A_TICKET_ISSUE"
+      ],
+      "needs": [
+        "1A_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "a_reissue",
+      "g": "1A",
+      "name": "Change a ticket (reissue)",
+      "steps": [
+        "1A_TICKET_RESHOP",
+        "1A_TICKET_QUOTE",
+        "1A_TICKET_REISSUE"
+      ],
+      "needs": [
+        "1A_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "n_book",
+      "g": "1A_NDC",
+      "name": "Book a flight",
+      "steps": [
+        "1A_SEARCH_FLIGHT",
+        "1A_ORDER_CONFIRM",
+        "1A_ORDER_CREATE"
+      ],
+      "needs": []
+    },
+    {
+      "id": "f_book",
+      "g": "1F",
+      "name": "Book a flight",
+      "steps": [
+        "1F_SEARCH_FLIGHT",
+        "1F_SEARCH_CONFIRM",
+        "1F_BOOKING_FLIGHT"
+      ],
+      "needs": []
+    },
+    {
+      "id": "f_rebook",
+      "g": "1F",
+      "name": "Change flights before ticketing",
+      "steps": [
+        "1F_REBOOK_RESHOP",
+        "1F_REBOOK_QUOTE",
+        "1F_REBOOK_CONFIRM"
+      ],
+      "needs": [
+        "1F_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "f_reissue",
+      "g": "1F",
+      "name": "Change a ticket (reissue)",
+      "steps": [
+        "1F_TICKET_REISSUE",
+        "1F_TICKET_CHANGE"
+      ],
+      "needs": [
+        "1F_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "t_book",
+      "g": "TK",
+      "name": "Book a flight",
+      "steps": [
+        "TK_SEARCH_FLIGHT",
+        "TK_SEARCH_CONFIRM",
+        "TK_BOOKING_FLIGHT"
+      ],
+      "needs": []
+    },
+    {
+      "id": "t_rebook",
+      "g": "TK",
+      "name": "Change flights before ticketing",
+      "steps": [
+        "TK_REBOOK_RESHOP",
+        "TK_REBOOK_QUOTE",
+        "TK_REBOOK_CONFIRM"
+      ],
+      "needs": [
+        "TK_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "t_reissue",
+      "g": "TK",
+      "name": "Change a ticket (reissue)",
+      "steps": [
+        "TK_TICKET_RESHOP",
+        "TK_TICKET_QUOTE",
+        "TK_TICKET_REISSUE"
+      ],
+      "needs": [
+        "TK_BOOKING_RETRIVE"
+      ]
+    },
+    {
+      "id": "z_book",
+      "g": "FZ",
+      "name": "Book a flight",
+      "steps": [
+        "FZ_SEARCH_FLIGHT",
+        "FZ_SEARCH_CONFIRM",
+        "FZ_BOOKING_FLIGHT"
+      ],
+      "needs": []
+    },
+    {
+      "id": "g_book",
+      "g": "G9",
+      "name": "Book a flight",
+      "steps": [
+        "G9_SEARCH_FLIGHT",
+        "G9_SEARCH_CONFIRM",
+        "G9_BOOKING_FLIGHT"
+      ],
+      "needs": []
+    }
+  ],
+  "multis": [
+    {
+      "id": "x_FZ",
+      "g": "FZ",
+      "stage": "extras",
+      "name": "Extras: baggage, meal & seat",
+      "desc": "Choose which extras each person may add.",
+      "perms": [
+        "FZ_ANCILLARY_BAGGAGE_ADD",
+        "FZ_ANCILLARY_MEAL_ADD",
+        "FZ_ANCILLARY_SEAT_ADD",
+        "FZ_BOOKING_ANCILLARY_REMOVE"
+      ]
+    },
+    {
+      "id": "x_G9",
+      "g": "G9",
+      "stage": "extras",
+      "name": "Extras: baggage, meal & seat",
+      "desc": "Choose which extras each person may add.",
+      "perms": [
+        "G9_ANCILLARY_BAGGAGE_ADD",
+        "G9_ANCILLARY_MEAL_ADD",
+        "G9_ANCILLARY_SEAT_ADD"
+      ]
+    },
+    {
+      "id": "m_users",
+      "g": "users",
+      "name": "Users",
+      "desc": "Work with user logins.",
+      "perms": [
+        "USER_LIST",
+        "USER_VIEW",
+        "USER_CREATE",
+        "USER_UPDATE",
+        "USER_INACTIVE",
+        "USER_DELETE"
+      ]
+    },
+    {
+      "id": "m_usersec",
+      "g": "users",
+      "name": "User security",
+      "desc": "Passwords, devices and two-step login.",
+      "perms": [
+        "USER_PASSWORD_RESET_EMAIL",
+        "USER_VIEW_AS",
+        "DEVICE_BLOCK_UNBLOCK",
+        "TWO_FACTOR_MANAGE"
+      ]
+    },
+    {
+      "id": "m_offices",
+      "g": "offices",
+      "name": "Offices",
+      "desc": "Work with offices and agencies.",
+      "perms": [
+        "OFFICE_LIST",
+        "OFFICE_VIEW",
+        "OFFICE_CREATE",
+        "OFFICE_UPDATE",
+        "OFFICE_INACTIVE",
+        "OFFICE_DELETE"
+      ]
+    },
+    {
+      "id": "m_offset",
+      "g": "offices",
+      "name": "Office settings & PCC",
+      "desc": "Markup, search access and booking-system IDs (PCC).",
+      "perms": [
+        "OFFICE_MARGIN",
+        "OFFICE_SEARCH_CONTROL",
+        "GDS_OFFICE_CREATE",
+        "GDS_OFFICE_ASSIGN",
+        "GDS_OFFICE_UPDATE"
+      ]
+    },
+    {
+      "id": "m_docs",
+      "g": "offices",
+      "name": "Office documents",
+      "desc": "Documents uploaded for an office.",
+      "perms": [
+        "DOCUMENT_VIEW",
+        "DOCUMENT_UPLOAD",
+        "DOCUMENT_DOWNLOAD",
+        "DOCUMENT_UPDATE",
+        "DOCUMENT_DELETE"
+      ]
+    },
+    {
+      "id": "m_profile",
+      "g": "offices",
+      "name": "Agency profile & agreements",
+      "desc": "Agency profile form and signed agreements.",
+      "perms": [
+        "PROFILE_UPGRADE",
+        "PROFILE_REVIEW",
+        "AGREEMENT_VIEW",
+        "AGREEMENT_MANAGE"
+      ]
+    },
+    {
+      "id": "m_airline",
+      "g": "reference",
+      "name": "Airlines",
+      "desc": "The airline list used everywhere.",
+      "perms": [
+        "AIRLINE_VIEW",
+        "AIRLINE_CREATE",
+        "AIRLINE_UPDATE",
+        "AIRLINE_DELETE"
+      ]
+    },
+    {
+      "id": "m_airport",
+      "g": "reference",
+      "name": "Airports",
+      "desc": "The airport list used everywhere.",
+      "perms": [
+        "AIRPORT_VIEW",
+        "AIRPORT_CREATE",
+        "AIRPORT_UPDATE",
+        "AIRPORT_DELETE"
+      ]
+    },
+    {
+      "id": "m_banner",
+      "g": "reference",
+      "name": "Banners",
+      "desc": "Banners shown to everyone after login.",
+      "perms": [
+        "BANNER_VIEW",
+        "BANNER_CREATE",
+        "BANNER_STATUS",
+        "BANNER_PRIORITY",
+        "BANNER_DELETE"
+      ]
+    },
+    {
+      "id": "m_fop",
+      "g": "money",
+      "name": "Payment methods",
+      "desc": "Card, cash and credit options at ticketing.",
+      "perms": [
+        "FOP_VIEW",
+        "FOP_CREATE",
+        "FOP_UPDATE",
+        "FOP_SELECT",
+        "FOP_DELETE"
+      ]
+    },
+    {
+      "id": "m_invoice",
+      "g": "money",
+      "name": "Invoices & balance",
+      "desc": "Balance, statements and invoices.",
+      "perms": [
+        "INVOICE_VIEW",
+        "INVOICE_CREATE",
+        "INVOICE_UPDATE"
+      ]
+    },
+    {
+      "id": "m_limit",
+      "g": "money",
+      "name": "Credit limits",
+      "desc": "How much credit an office can use.",
+      "perms": [
+        "LIMIT_LIST",
+        "LIMIT_VIEW",
+        "LIMIT_CREATE",
+        "LIMIT_UPDATE"
+      ]
+    },
+    {
+      "id": "m_slip",
+      "g": "money",
+      "name": "Payment slips",
+      "desc": "Bank transfer receipts from agencies.",
+      "perms": [
+        "PAYMENTSLIP_LIST",
+        "PAYMENTSLIP_VIEW",
+        "PAYMENTSLIP_UPLOAD",
+        "PAYMENTSLIP_DELETE"
+      ]
+    },
+    {
+      "id": "m_perm",
+      "g": "admin",
+      "name": "Permissions",
+      "desc": "Who can see and change other people's permissions.",
+      "perms": [
+        "PERMISSION_LIST",
+        "PERMISSION_VIEW",
+        "PERMISSION_ASSIGN",
+        "PERMISSION_UPDATE"
+      ]
+    },
+    {
+      "id": "m_roles",
+      "g": "legacy",
+      "name": "Old roles",
+      "desc": "Left over from an old system. Nothing uses these.",
+      "perms": [
+        "ROLE_LIST",
+        "ROLE_VIEW",
+        "ROLE_CREATE",
+        "ROLE_UPDATE",
+        "ROLE_ASSIGN",
+        "ROLE_DELETE"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "f:a_book",
+      "type": "flow",
+      "flow": {
+        "id": "a_book",
+        "g": "1A",
+        "name": "Book a flight",
+        "steps": [
+          "1A_SEARCH_FLIGHT",
+          "1A_SEARCH_CONFIRM",
+          "1A_BOOKING_FLIGHT"
+        ],
+        "needs": []
+      },
+      "g": "1A",
+      "name": "Book a flight",
+      "perms": [
+        "1A_SEARCH_FLIGHT",
+        "1A_SEARCH_CONFIRM",
+        "1A_BOOKING_FLIGHT"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "f:a_rebook",
+      "type": "flow",
+      "flow": {
+        "id": "a_rebook",
+        "g": "1A",
+        "name": "Change flights before ticketing",
+        "steps": [
+          "1A_REBOOK_RESHOP",
+          "1A_REBOOK_QUOTE",
+          "1A_REBOOK_CONFIRM"
+        ],
+        "needs": [
+          "1A_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "1A",
+      "name": "Change flights before ticketing",
+      "perms": [
+        "1A_REBOOK_RESHOP",
+        "1A_REBOOK_QUOTE",
+        "1A_REBOOK_CONFIRM"
+      ],
+      "seqKey": "flow:rebook",
+      "desc": "Find new flights → Price the change → Confirm the change",
+      "stage": "manage"
+    },
+    {
+      "key": "f:a_issue",
+      "type": "flow",
+      "flow": {
+        "id": "a_issue",
+        "g": "1A",
+        "name": "Issue a ticket",
+        "steps": [
+          "1A_TICKET_QUOTE",
+          "1A_TICKET_ISSUE"
+        ],
+        "needs": [
+          "1A_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "1A",
+      "name": "Issue a ticket",
+      "perms": [
+        "1A_TICKET_QUOTE",
+        "1A_TICKET_ISSUE"
+      ],
+      "seqKey": "flow:issue",
+      "desc": "See the ticket price → Issue the ticket",
+      "stage": "ticket"
+    },
+    {
+      "key": "f:a_reissue",
+      "type": "flow",
+      "flow": {
+        "id": "a_reissue",
+        "g": "1A",
+        "name": "Change a ticket (reissue)",
+        "steps": [
+          "1A_TICKET_RESHOP",
+          "1A_TICKET_QUOTE",
+          "1A_TICKET_REISSUE"
+        ],
+        "needs": [
+          "1A_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "1A",
+      "name": "Change a ticket (reissue)",
+      "perms": [
+        "1A_TICKET_RESHOP",
+        "1A_TICKET_QUOTE",
+        "1A_TICKET_REISSUE"
+      ],
+      "seqKey": "flow:reissue",
+      "desc": "Check if a ticket can be changed → See the ticket price → Issue the changed ticket",
+      "stage": "after"
+    },
+    {
+      "key": "f:n_book",
+      "type": "flow",
+      "flow": {
+        "id": "n_book",
+        "g": "1A_NDC",
+        "name": "Book a flight",
+        "steps": [
+          "1A_SEARCH_FLIGHT",
+          "1A_ORDER_CONFIRM",
+          "1A_ORDER_CREATE"
+        ],
+        "needs": []
+      },
+      "g": "1A_NDC",
+      "name": "Book a flight",
+      "perms": [
+        "1A_SEARCH_FLIGHT",
+        "1A_ORDER_CONFIRM",
+        "1A_ORDER_CREATE"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "f:f_book",
+      "type": "flow",
+      "flow": {
+        "id": "f_book",
+        "g": "1F",
+        "name": "Book a flight",
+        "steps": [
+          "1F_SEARCH_FLIGHT",
+          "1F_SEARCH_CONFIRM",
+          "1F_BOOKING_FLIGHT"
+        ],
+        "needs": []
+      },
+      "g": "1F",
+      "name": "Book a flight",
+      "perms": [
+        "1F_SEARCH_FLIGHT",
+        "1F_SEARCH_CONFIRM",
+        "1F_BOOKING_FLIGHT"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "f:f_rebook",
+      "type": "flow",
+      "flow": {
+        "id": "f_rebook",
+        "g": "1F",
+        "name": "Change flights before ticketing",
+        "steps": [
+          "1F_REBOOK_RESHOP",
+          "1F_REBOOK_QUOTE",
+          "1F_REBOOK_CONFIRM"
+        ],
+        "needs": [
+          "1F_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "1F",
+      "name": "Change flights before ticketing",
+      "perms": [
+        "1F_REBOOK_RESHOP",
+        "1F_REBOOK_QUOTE",
+        "1F_REBOOK_CONFIRM"
+      ],
+      "seqKey": "flow:rebook",
+      "desc": "Find new flights → Price the change → Confirm the change",
+      "stage": "manage"
+    },
+    {
+      "key": "f:f_reissue",
+      "type": "flow",
+      "flow": {
+        "id": "f_reissue",
+        "g": "1F",
+        "name": "Change a ticket (reissue)",
+        "steps": [
+          "1F_TICKET_REISSUE",
+          "1F_TICKET_CHANGE"
+        ],
+        "needs": [
+          "1F_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "1F",
+      "name": "Change a ticket (reissue)",
+      "perms": [
+        "1F_TICKET_REISSUE",
+        "1F_TICKET_CHANGE"
+      ],
+      "seqKey": "flow:reissue",
+      "desc": "Check if a ticket can be changed → Issue the changed ticket",
+      "stage": "after"
+    },
+    {
+      "key": "f:t_book",
+      "type": "flow",
+      "flow": {
+        "id": "t_book",
+        "g": "TK",
+        "name": "Book a flight",
+        "steps": [
+          "TK_SEARCH_FLIGHT",
+          "TK_SEARCH_CONFIRM",
+          "TK_BOOKING_FLIGHT"
+        ],
+        "needs": []
+      },
+      "g": "TK",
+      "name": "Book a flight",
+      "perms": [
+        "TK_SEARCH_FLIGHT",
+        "TK_SEARCH_CONFIRM",
+        "TK_BOOKING_FLIGHT"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "f:t_rebook",
+      "type": "flow",
+      "flow": {
+        "id": "t_rebook",
+        "g": "TK",
+        "name": "Change flights before ticketing",
+        "steps": [
+          "TK_REBOOK_RESHOP",
+          "TK_REBOOK_QUOTE",
+          "TK_REBOOK_CONFIRM"
+        ],
+        "needs": [
+          "TK_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "TK",
+      "name": "Change flights before ticketing",
+      "perms": [
+        "TK_REBOOK_RESHOP",
+        "TK_REBOOK_QUOTE",
+        "TK_REBOOK_CONFIRM"
+      ],
+      "seqKey": "flow:rebook",
+      "desc": "Find new flights → Price the change → Confirm the change",
+      "stage": "manage"
+    },
+    {
+      "key": "f:t_reissue",
+      "type": "flow",
+      "flow": {
+        "id": "t_reissue",
+        "g": "TK",
+        "name": "Change a ticket (reissue)",
+        "steps": [
+          "TK_TICKET_RESHOP",
+          "TK_TICKET_QUOTE",
+          "TK_TICKET_REISSUE"
+        ],
+        "needs": [
+          "TK_BOOKING_RETRIVE"
+        ]
+      },
+      "g": "TK",
+      "name": "Change a ticket (reissue)",
+      "perms": [
+        "TK_TICKET_RESHOP",
+        "TK_TICKET_QUOTE",
+        "TK_TICKET_REISSUE"
+      ],
+      "seqKey": "flow:reissue",
+      "desc": "Check if a ticket can be changed → See the ticket price → Issue the changed ticket",
+      "stage": "after"
+    },
+    {
+      "key": "f:z_book",
+      "type": "flow",
+      "flow": {
+        "id": "z_book",
+        "g": "FZ",
+        "name": "Book a flight",
+        "steps": [
+          "FZ_SEARCH_FLIGHT",
+          "FZ_SEARCH_CONFIRM",
+          "FZ_BOOKING_FLIGHT"
+        ],
+        "needs": []
+      },
+      "g": "FZ",
+      "name": "Book a flight",
+      "perms": [
+        "FZ_SEARCH_FLIGHT",
+        "FZ_SEARCH_CONFIRM",
+        "FZ_BOOKING_FLIGHT"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "f:g_book",
+      "type": "flow",
+      "flow": {
+        "id": "g_book",
+        "g": "G9",
+        "name": "Book a flight",
+        "steps": [
+          "G9_SEARCH_FLIGHT",
+          "G9_SEARCH_CONFIRM",
+          "G9_BOOKING_FLIGHT"
+        ],
+        "needs": []
+      },
+      "g": "G9",
+      "name": "Book a flight",
+      "perms": [
+        "G9_SEARCH_FLIGHT",
+        "G9_SEARCH_CONFIRM",
+        "G9_BOOKING_FLIGHT"
+      ],
+      "seqKey": "flow:book",
+      "desc": "Search flights → Confirm price & seats → Create the booking",
+      "stage": "search"
+    },
+    {
+      "key": "m:x_FZ",
+      "type": "multi",
+      "g": "FZ",
+      "name": "Extras: baggage, meal & seat",
+      "desc": "Choose which extras each person may add.",
+      "perms": [
+        "FZ_ANCILLARY_BAGGAGE_ADD",
+        "FZ_ANCILLARY_MEAL_ADD",
+        "FZ_ANCILLARY_SEAT_ADD",
+        "FZ_BOOKING_ANCILLARY_REMOVE"
+      ],
+      "stage": "extras"
+    },
+    {
+      "key": "m:x_G9",
+      "type": "multi",
+      "g": "G9",
+      "name": "Extras: baggage, meal & seat",
+      "desc": "Choose which extras each person may add.",
+      "perms": [
+        "G9_ANCILLARY_BAGGAGE_ADD",
+        "G9_ANCILLARY_MEAL_ADD",
+        "G9_ANCILLARY_SEAT_ADD"
+      ],
+      "stage": "extras"
+    },
+    {
+      "key": "m:m_users",
+      "type": "multi",
+      "g": "users",
+      "name": "Users",
+      "desc": "Work with user logins.",
+      "perms": [
+        "USER_LIST",
+        "USER_VIEW",
+        "USER_CREATE",
+        "USER_UPDATE",
+        "USER_INACTIVE",
+        "USER_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_usersec",
+      "type": "multi",
+      "g": "users",
+      "name": "User security",
+      "desc": "Passwords, devices and two-step login.",
+      "perms": [
+        "USER_PASSWORD_RESET_EMAIL",
+        "USER_VIEW_AS",
+        "DEVICE_BLOCK_UNBLOCK",
+        "TWO_FACTOR_MANAGE"
+      ]
+    },
+    {
+      "key": "m:m_offices",
+      "type": "multi",
+      "g": "offices",
+      "name": "Offices",
+      "desc": "Work with offices and agencies.",
+      "perms": [
+        "OFFICE_LIST",
+        "OFFICE_VIEW",
+        "OFFICE_CREATE",
+        "OFFICE_UPDATE",
+        "OFFICE_INACTIVE",
+        "OFFICE_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_offset",
+      "type": "multi",
+      "g": "offices",
+      "name": "Office settings & PCC",
+      "desc": "Markup, search access and booking-system IDs (PCC).",
+      "perms": [
+        "OFFICE_MARGIN",
+        "OFFICE_SEARCH_CONTROL",
+        "GDS_OFFICE_CREATE",
+        "GDS_OFFICE_ASSIGN",
+        "GDS_OFFICE_UPDATE"
+      ]
+    },
+    {
+      "key": "m:m_docs",
+      "type": "multi",
+      "g": "offices",
+      "name": "Office documents",
+      "desc": "Documents uploaded for an office.",
+      "perms": [
+        "DOCUMENT_VIEW",
+        "DOCUMENT_UPLOAD",
+        "DOCUMENT_DOWNLOAD",
+        "DOCUMENT_UPDATE",
+        "DOCUMENT_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_profile",
+      "type": "multi",
+      "g": "offices",
+      "name": "Agency profile & agreements",
+      "desc": "Agency profile form and signed agreements.",
+      "perms": [
+        "PROFILE_UPGRADE",
+        "PROFILE_REVIEW",
+        "AGREEMENT_VIEW",
+        "AGREEMENT_MANAGE"
+      ]
+    },
+    {
+      "key": "m:m_airline",
+      "type": "multi",
+      "g": "reference",
+      "name": "Airlines",
+      "desc": "The airline list used everywhere.",
+      "perms": [
+        "AIRLINE_VIEW",
+        "AIRLINE_CREATE",
+        "AIRLINE_UPDATE",
+        "AIRLINE_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_airport",
+      "type": "multi",
+      "g": "reference",
+      "name": "Airports",
+      "desc": "The airport list used everywhere.",
+      "perms": [
+        "AIRPORT_VIEW",
+        "AIRPORT_CREATE",
+        "AIRPORT_UPDATE",
+        "AIRPORT_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_banner",
+      "type": "multi",
+      "g": "reference",
+      "name": "Banners",
+      "desc": "Banners shown to everyone after login.",
+      "perms": [
+        "BANNER_VIEW",
+        "BANNER_CREATE",
+        "BANNER_STATUS",
+        "BANNER_PRIORITY",
+        "BANNER_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_fop",
+      "type": "multi",
+      "g": "money",
+      "name": "Payment methods",
+      "desc": "Card, cash and credit options at ticketing.",
+      "perms": [
+        "FOP_VIEW",
+        "FOP_CREATE",
+        "FOP_UPDATE",
+        "FOP_SELECT",
+        "FOP_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_invoice",
+      "type": "multi",
+      "g": "money",
+      "name": "Invoices & balance",
+      "desc": "Balance, statements and invoices.",
+      "perms": [
+        "INVOICE_VIEW",
+        "INVOICE_CREATE",
+        "INVOICE_UPDATE"
+      ]
+    },
+    {
+      "key": "m:m_limit",
+      "type": "multi",
+      "g": "money",
+      "name": "Credit limits",
+      "desc": "How much credit an office can use.",
+      "perms": [
+        "LIMIT_LIST",
+        "LIMIT_VIEW",
+        "LIMIT_CREATE",
+        "LIMIT_UPDATE"
+      ]
+    },
+    {
+      "key": "m:m_slip",
+      "type": "multi",
+      "g": "money",
+      "name": "Payment slips",
+      "desc": "Bank transfer receipts from agencies.",
+      "perms": [
+        "PAYMENTSLIP_LIST",
+        "PAYMENTSLIP_VIEW",
+        "PAYMENTSLIP_UPLOAD",
+        "PAYMENTSLIP_DELETE"
+      ]
+    },
+    {
+      "key": "m:m_perm",
+      "type": "multi",
+      "g": "admin",
+      "name": "Permissions",
+      "desc": "Who can see and change other people's permissions.",
+      "perms": [
+        "PERMISSION_LIST",
+        "PERMISSION_VIEW",
+        "PERMISSION_ASSIGN",
+        "PERMISSION_UPDATE"
+      ]
+    },
+    {
+      "key": "m:m_roles",
+      "type": "multi",
+      "g": "legacy",
+      "name": "Old roles",
+      "desc": "Left over from an old system. Nothing uses these.",
+      "perms": [
+        "ROLE_LIST",
+        "ROLE_VIEW",
+        "ROLE_CREATE",
+        "ROLE_UPDATE",
+        "ROLE_ASSIGN",
+        "ROLE_DELETE"
+      ]
+    },
+    {
+      "key": "p:1A_SEARCH_CALENDAR",
+      "type": "single",
+      "perm": "1A_SEARCH_CALENDAR",
+      "g": "1A",
+      "name": "Fare calendar",
+      "desc": "Compare prices on nearby dates.",
+      "perms": [
+        "1A_SEARCH_CALENDAR"
+      ],
+      "stage": "search",
+      "order": 1
+    },
+    {
+      "key": "p:1A_SEARCH_FARE_RULES",
+      "type": "single",
+      "perm": "1A_SEARCH_FARE_RULES",
+      "g": "1A",
+      "name": "Read fare rules",
+      "desc": "See baggage, change and refund rules of a fare.",
+      "perms": [
+        "1A_SEARCH_FARE_RULES"
+      ],
+      "stage": "search",
+      "order": 2
+    },
+    {
+      "key": "p:1A_SEARCH_UPSELL",
+      "type": "single",
+      "perm": "1A_SEARCH_UPSELL",
+      "g": "1A",
+      "name": "See higher fare options",
+      "desc": "Show better fare types for the same flight.",
+      "perms": [
+        "1A_SEARCH_UPSELL"
+      ],
+      "stage": "search",
+      "order": 3
+    },
+    {
+      "key": "p:1A_BOOKING_SEARCH",
+      "type": "single",
+      "perm": "1A_BOOKING_SEARCH",
+      "g": "1A",
+      "name": "Search the booking list",
+      "desc": "Look up bookings in the list.",
+      "perms": [
+        "1A_BOOKING_SEARCH"
+      ],
+      "stage": "manage",
+      "order": 4
+    },
+    {
+      "key": "p:1A_BOOKING_RETRIVE",
+      "type": "single",
+      "perm": "1A_BOOKING_RETRIVE",
+      "g": "1A",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "1A_BOOKING_RETRIVE"
+      ],
+      "stage": "manage",
+      "order": 5
+    },
+    {
+      "key": "p:1A_BOOKING_UPDATE",
+      "type": "single",
+      "perm": "1A_BOOKING_UPDATE",
+      "g": "1A",
+      "name": "Edit passenger details",
+      "desc": "Add passport details or accept a new price.",
+      "perms": [
+        "1A_BOOKING_UPDATE"
+      ],
+      "stage": "manage",
+      "order": 7
+    },
+    {
+      "key": "p:1A_BOOKING_SPLIT",
+      "type": "single",
+      "perm": "1A_BOOKING_SPLIT",
+      "g": "1A",
+      "name": "Split a booking",
+      "desc": "Move some passengers into a separate booking.",
+      "perms": [
+        "1A_BOOKING_SPLIT"
+      ],
+      "stage": "manage",
+      "order": 9
+    },
+    {
+      "key": "p:1A_BOOKING_REQUOTE",
+      "type": "single",
+      "perm": "1A_BOOKING_REQUOTE",
+      "g": "1A",
+      "name": "Get a new price for a booking",
+      "desc": "Check today's price for a booking that isn't ticketed.",
+      "perms": [
+        "1A_BOOKING_REQUOTE"
+      ],
+      "stage": "manage",
+      "order": 8
+    },
+    {
+      "key": "p:1A_BOOKING_CANCEL",
+      "type": "single",
+      "perm": "1A_BOOKING_CANCEL",
+      "g": "1A",
+      "name": "Cancel a booking",
+      "desc": "Cancel a booking before it is ticketed.",
+      "perms": [
+        "1A_BOOKING_CANCEL"
+      ],
+      "stage": "manage",
+      "order": 11
+    },
+    {
+      "key": "p:NEXI_PAY_AND_ISSUE_TICKET",
+      "type": "single",
+      "perm": "NEXI_PAY_AND_ISSUE_TICKET",
+      "g": "1A",
+      "name": "Pay by card (Nexi) and issue",
+      "desc": "Pay with a card through Nexi and issue the ticket.",
+      "perms": [
+        "NEXI_PAY_AND_ISSUE_TICKET"
+      ],
+      "stage": "ticket",
+      "order": 16
+    },
+    {
+      "key": "p:1A_TICKET_REFUND",
+      "type": "single",
+      "perm": "1A_TICKET_REFUND",
+      "g": "1A",
+      "name": "Refund a ticket",
+      "desc": "Start and process a ticket refund.",
+      "perms": [
+        "1A_TICKET_REFUND"
+      ],
+      "stage": "after",
+      "order": 20
+    },
+    {
+      "key": "p:1A_TICKET_VOID",
+      "type": "single",
+      "perm": "1A_TICKET_VOID",
+      "g": "1A",
+      "name": "Cancel a ticket the same day (void)",
+      "desc": "Cancel a ticket on the day it was issued, with no fee.",
+      "perms": [
+        "1A_TICKET_VOID"
+      ],
+      "stage": "after",
+      "order": 17
+    },
+    {
+      "key": "p:1A_REPORT_SALES",
+      "type": "single",
+      "perm": "1A_REPORT_SALES",
+      "g": "1A",
+      "name": "Sales report",
+      "desc": "See ticket sales for this system.",
+      "perms": [
+        "1A_REPORT_SALES"
+      ],
+      "stage": "reports",
+      "order": 21
+    },
+    {
+      "key": "p:1A_ORDER_ISSUE",
+      "type": "single",
+      "perm": "1A_ORDER_ISSUE",
+      "g": "1A_NDC",
+      "name": "Issue a ticket",
+      "desc": "Turn a booking into a paid ticket.",
+      "perms": [
+        "1A_ORDER_ISSUE"
+      ],
+      "stage": "ticket",
+      "order": 15
+    },
+    {
+      "key": "p:1A_ORDER_RETRIEVE",
+      "type": "single",
+      "perm": "1A_ORDER_RETRIEVE",
+      "g": "1A_NDC",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "1A_ORDER_RETRIEVE"
+      ],
+      "stage": "manage",
+      "order": 6
+    },
+    {
+      "key": "p:1A_ORDER_CANCEL",
+      "type": "single",
+      "perm": "1A_ORDER_CANCEL",
+      "g": "1A_NDC",
+      "name": "Cancel a booking",
+      "desc": "Cancel a booking before it is ticketed.",
+      "perms": [
+        "1A_ORDER_CANCEL"
+      ],
+      "stage": "manage",
+      "order": 12
+    },
+    {
+      "key": "p:1A_ORDER_VOID",
+      "type": "single",
+      "perm": "1A_ORDER_VOID",
+      "g": "1A_NDC",
+      "name": "Cancel a ticket the same day (void)",
+      "desc": "Cancel a ticket on the day it was issued, with no fee.",
+      "perms": [
+        "1A_ORDER_VOID"
+      ],
+      "stage": "after",
+      "order": 18
+    },
+    {
+      "key": "p:1F_SEARCH_CALENDAR",
+      "type": "single",
+      "perm": "1F_SEARCH_CALENDAR",
+      "g": "1F",
+      "name": "Fare calendar",
+      "desc": "Compare prices on nearby dates.",
+      "perms": [
+        "1F_SEARCH_CALENDAR"
+      ],
+      "stage": "search",
+      "order": 1
+    },
+    {
+      "key": "p:1F_SEARCH_FARE_RULES",
+      "type": "single",
+      "perm": "1F_SEARCH_FARE_RULES",
+      "g": "1F",
+      "name": "Read fare rules",
+      "desc": "See baggage, change and refund rules of a fare.",
+      "perms": [
+        "1F_SEARCH_FARE_RULES"
+      ],
+      "stage": "search",
+      "order": 2
+    },
+    {
+      "key": "p:1F_BOOKING_RETRIVE",
+      "type": "single",
+      "perm": "1F_BOOKING_RETRIVE",
+      "g": "1F",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "1F_BOOKING_RETRIVE"
+      ],
+      "stage": "manage",
+      "order": 5
+    },
+    {
+      "key": "p:1F_BOOKING_UPDATE",
+      "type": "single",
+      "perm": "1F_BOOKING_UPDATE",
+      "g": "1F",
+      "name": "Edit passenger details",
+      "desc": "Add passport details or accept a new price.",
+      "perms": [
+        "1F_BOOKING_UPDATE"
+      ],
+      "stage": "manage",
+      "order": 7
+    },
+    {
+      "key": "p:1F_BOOKING_SPLIT",
+      "type": "single",
+      "perm": "1F_BOOKING_SPLIT",
+      "g": "1F",
+      "name": "Split a booking",
+      "desc": "Move some passengers into a separate booking.",
+      "perms": [
+        "1F_BOOKING_SPLIT"
+      ],
+      "stage": "manage",
+      "order": 9
+    },
+    {
+      "key": "p:1F_BOOKING_REQUOTE",
+      "type": "single",
+      "perm": "1F_BOOKING_REQUOTE",
+      "g": "1F",
+      "name": "Get a new price for a booking",
+      "desc": "Check today's price for a booking that isn't ticketed.",
+      "perms": [
+        "1F_BOOKING_REQUOTE"
+      ],
+      "stage": "manage",
+      "order": 8
+    },
+    {
+      "key": "p:1F_BOOKING_CANCEL",
+      "type": "single",
+      "perm": "1F_BOOKING_CANCEL",
+      "g": "1F",
+      "name": "Cancel a booking",
+      "desc": "Cancel a booking before it is ticketed.",
+      "perms": [
+        "1F_BOOKING_CANCEL"
+      ],
+      "stage": "manage",
+      "order": 11
+    },
+    {
+      "key": "p:1F_TICKET_ISSUE",
+      "type": "single",
+      "perm": "1F_TICKET_ISSUE",
+      "g": "1F",
+      "name": "Issue a ticket",
+      "desc": "Turn a booking into a paid ticket.",
+      "perms": [
+        "1F_TICKET_ISSUE"
+      ],
+      "stage": "ticket",
+      "order": 14
+    },
+    {
+      "key": "p:1F_TICKET_RESHOP",
+      "type": "single",
+      "perm": "1F_TICKET_RESHOP",
+      "g": "gdsunused",
+      "name": "Check if a ticket can be changed (Farelogix)",
+      "desc": "No screen uses this yet.",
+      "perms": [
+        "1F_TICKET_RESHOP"
+      ],
+      "stage": "after",
+      "order": 99
+    },
+    {
+      "key": "p:1F_TICKET_REFUND",
+      "type": "single",
+      "perm": "1F_TICKET_REFUND",
+      "g": "1F",
+      "name": "Refund a ticket",
+      "desc": "Start and process a ticket refund.",
+      "perms": [
+        "1F_TICKET_REFUND"
+      ],
+      "stage": "after",
+      "order": 20
+    },
+    {
+      "key": "p:1F_TICKET_VOID",
+      "type": "single",
+      "perm": "1F_TICKET_VOID",
+      "g": "1F",
+      "name": "Cancel a ticket the same day (void)",
+      "desc": "Cancel a ticket on the day it was issued, with no fee.",
+      "perms": [
+        "1F_TICKET_VOID"
+      ],
+      "stage": "after",
+      "order": 17
+    },
+    {
+      "key": "p:1F_INVOICE_MANUAL",
+      "type": "single",
+      "perm": "1F_INVOICE_MANUAL",
+      "g": "1F",
+      "name": "Manual invoices",
+      "desc": "Create invoices for bookings by hand.",
+      "perms": [
+        "1F_INVOICE_MANUAL"
+      ],
+      "stage": "reports",
+      "order": 22
+    },
+    {
+      "key": "p:TK_SEARCH_CALENDAR",
+      "type": "single",
+      "perm": "TK_SEARCH_CALENDAR",
+      "g": "TK",
+      "name": "Fare calendar",
+      "desc": "Compare prices on nearby dates.",
+      "perms": [
+        "TK_SEARCH_CALENDAR"
+      ],
+      "stage": "search",
+      "order": 1
+    },
+    {
+      "key": "p:TK_SEARCH_FARE_RULES",
+      "type": "single",
+      "perm": "TK_SEARCH_FARE_RULES",
+      "g": "TK",
+      "name": "Read fare rules",
+      "desc": "See baggage, change and refund rules of a fare.",
+      "perms": [
+        "TK_SEARCH_FARE_RULES"
+      ],
+      "stage": "search",
+      "order": 2
+    },
+    {
+      "key": "p:TK_BOOKING_SEARCH",
+      "type": "single",
+      "perm": "TK_BOOKING_SEARCH",
+      "g": "TK",
+      "name": "Search the booking list",
+      "desc": "Look up bookings in the list.",
+      "perms": [
+        "TK_BOOKING_SEARCH"
+      ],
+      "stage": "manage",
+      "order": 4
+    },
+    {
+      "key": "p:TK_BOOKING_RETRIVE",
+      "type": "single",
+      "perm": "TK_BOOKING_RETRIVE",
+      "g": "TK",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "TK_BOOKING_RETRIVE"
+      ],
+      "stage": "manage",
+      "order": 5
+    },
+    {
+      "key": "p:TK_BOOKING_UPDATE",
+      "type": "single",
+      "perm": "TK_BOOKING_UPDATE",
+      "g": "TK",
+      "name": "Edit passenger details",
+      "desc": "Add passport details or accept a new price.",
+      "perms": [
+        "TK_BOOKING_UPDATE"
+      ],
+      "stage": "manage",
+      "order": 7
+    },
+    {
+      "key": "p:TK_BOOKING_SPLIT",
+      "type": "single",
+      "perm": "TK_BOOKING_SPLIT",
+      "g": "TK",
+      "name": "Split a booking",
+      "desc": "Move some passengers into a separate booking.",
+      "perms": [
+        "TK_BOOKING_SPLIT"
+      ],
+      "stage": "manage",
+      "order": 9
+    },
+    {
+      "key": "p:TK_BOOKING_REQUOTE",
+      "type": "single",
+      "perm": "TK_BOOKING_REQUOTE",
+      "g": "TK",
+      "name": "Get a new price for a booking",
+      "desc": "Check today's price for a booking that isn't ticketed.",
+      "perms": [
+        "TK_BOOKING_REQUOTE"
+      ],
+      "stage": "manage",
+      "order": 8
+    },
+    {
+      "key": "p:TK_BOOKING_CANCEL",
+      "type": "single",
+      "perm": "TK_BOOKING_CANCEL",
+      "g": "TK",
+      "name": "Cancel a booking",
+      "desc": "Cancel a booking before it is ticketed.",
+      "perms": [
+        "TK_BOOKING_CANCEL"
+      ],
+      "stage": "manage",
+      "order": 11
+    },
+    {
+      "key": "p:TK_TICKET_ISSUE",
+      "type": "single",
+      "perm": "TK_TICKET_ISSUE",
+      "g": "TK",
+      "name": "Issue a ticket",
+      "desc": "Turn a booking into a paid ticket.",
+      "perms": [
+        "TK_TICKET_ISSUE"
+      ],
+      "stage": "ticket",
+      "order": 14
+    },
+    {
+      "key": "p:TK_TICKET_REFUND",
+      "type": "single",
+      "perm": "TK_TICKET_REFUND",
+      "g": "TK",
+      "name": "Refund a ticket",
+      "desc": "Start and process a ticket refund.",
+      "perms": [
+        "TK_TICKET_REFUND"
+      ],
+      "stage": "after",
+      "order": 20
+    },
+    {
+      "key": "p:TK_TICKET_VOID",
+      "type": "single",
+      "perm": "TK_TICKET_VOID",
+      "g": "TK",
+      "name": "Cancel a ticket the same day (void)",
+      "desc": "Cancel a ticket on the day it was issued, with no fee.",
+      "perms": [
+        "TK_TICKET_VOID"
+      ],
+      "stage": "after",
+      "order": 17
+    },
+    {
+      "key": "p:TK_INVOICE_MANUAL",
+      "type": "single",
+      "perm": "TK_INVOICE_MANUAL",
+      "g": "TK",
+      "name": "Manual invoices",
+      "desc": "Create invoices for bookings by hand.",
+      "perms": [
+        "TK_INVOICE_MANUAL"
+      ],
+      "stage": "reports",
+      "order": 22
+    },
+    {
+      "key": "p:FZ_SEARCH_FARE_RULES",
+      "type": "single",
+      "perm": "FZ_SEARCH_FARE_RULES",
+      "g": "FZ",
+      "name": "Read fare rules",
+      "desc": "See baggage, change and refund rules of a fare.",
+      "perms": [
+        "FZ_SEARCH_FARE_RULES"
+      ],
+      "stage": "search",
+      "order": 2
+    },
+    {
+      "key": "p:FZ_BOOKING_RETRIVE",
+      "type": "single",
+      "perm": "FZ_BOOKING_RETRIVE",
+      "g": "FZ",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "FZ_BOOKING_RETRIVE"
+      ],
+      "stage": "manage",
+      "order": 5
+    },
+    {
+      "key": "p:FZ_BOOKING_UPDATE",
+      "type": "single",
+      "perm": "FZ_BOOKING_UPDATE",
+      "g": "FZ",
+      "name": "Edit passenger details",
+      "desc": "Add passport details or accept a new price.",
+      "perms": [
+        "FZ_BOOKING_UPDATE"
+      ],
+      "stage": "manage",
+      "order": 7
+    },
+    {
+      "key": "p:FZ_BOOKING_REQUOTE",
+      "type": "single",
+      "perm": "FZ_BOOKING_REQUOTE",
+      "g": "FZ",
+      "name": "Get a new price for a booking",
+      "desc": "Check today's price for a booking that isn't ticketed.",
+      "perms": [
+        "FZ_BOOKING_REQUOTE"
+      ],
+      "stage": "manage",
+      "order": 8
+    },
+    {
+      "key": "p:FZ_BOOKING_CANCEL",
+      "type": "single",
+      "perm": "FZ_BOOKING_CANCEL",
+      "g": "FZ",
+      "name": "Cancel a booking",
+      "desc": "Cancel a booking before it is ticketed.",
+      "perms": [
+        "FZ_BOOKING_CANCEL"
+      ],
+      "stage": "manage",
+      "order": 11
+    },
+    {
+      "key": "p:FZ_TICKET_ISSUE",
+      "type": "single",
+      "perm": "FZ_TICKET_ISSUE",
+      "g": "FZ",
+      "name": "Issue a ticket",
+      "desc": "Turn a booking into a paid ticket.",
+      "perms": [
+        "FZ_TICKET_ISSUE"
+      ],
+      "stage": "ticket",
+      "order": 14
+    },
+    {
+      "key": "p:FZ_TICKET_VOID",
+      "type": "single",
+      "perm": "FZ_TICKET_VOID",
+      "g": "FZ",
+      "name": "Cancel a ticket the same day (void)",
+      "desc": "Cancel a ticket on the day it was issued, with no fee.",
+      "perms": [
+        "FZ_TICKET_VOID"
+      ],
+      "stage": "after",
+      "order": 17
+    },
+    {
+      "key": "p:G9_BOOKING_RETRIVE",
+      "type": "single",
+      "perm": "G9_BOOKING_RETRIVE",
+      "g": "G9",
+      "name": "Open a booking",
+      "desc": "Open a booking by its reference. Most booking actions need this.",
+      "perms": [
+        "G9_BOOKING_RETRIVE"
+      ],
+      "stage": "manage",
+      "order": 5
+    },
+    {
+      "key": "p:G9_BOOKING_UPDATE",
+      "type": "single",
+      "perm": "G9_BOOKING_UPDATE",
+      "g": "G9",
+      "name": "Edit passenger details",
+      "desc": "Add passport details or accept a new price.",
+      "perms": [
+        "G9_BOOKING_UPDATE"
+      ],
+      "stage": "manage",
+      "order": 7
+    },
+    {
+      "key": "p:G9_TICKET_ISSUE",
+      "type": "single",
+      "perm": "G9_TICKET_ISSUE",
+      "g": "G9",
+      "name": "Issue a ticket",
+      "desc": "Turn a booking into a paid ticket.",
+      "perms": [
+        "G9_TICKET_ISSUE"
+      ],
+      "stage": "ticket",
+      "order": 14
+    },
+    {
+      "key": "p:BOOKING_RETRIEVE_OUTSIDE",
+      "type": "single",
+      "perm": "BOOKING_RETRIEVE_OUTSIDE",
+      "g": "allgds",
+      "name": "Open bookings made outside the portal",
+      "desc": "Open a booking made directly in the booking system.",
+      "perms": [
+        "BOOKING_RETRIEVE_OUTSIDE"
+      ],
+      "stage": "manage",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_BOOKING",
+      "type": "single",
+      "perm": "REPORT_BOOKING",
+      "g": "reports",
+      "name": "Booking report",
+      "desc": "See and export bookings.",
+      "perms": [
+        "REPORT_BOOKING"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_SEARCH",
+      "type": "single",
+      "perm": "REPORT_SEARCH",
+      "g": "reports",
+      "name": "Search report",
+      "desc": "See the flight searches made.",
+      "perms": [
+        "REPORT_SEARCH"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_ACTIVITY",
+      "type": "single",
+      "perm": "REPORT_ACTIVITY",
+      "g": "reports",
+      "name": "Daily activity report",
+      "desc": "See what happened today.",
+      "perms": [
+        "REPORT_ACTIVITY"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_FARE_TIMELIMIT",
+      "type": "single",
+      "perm": "REPORT_FARE_TIMELIMIT",
+      "g": "reports",
+      "name": "Fare time-limit report",
+      "desc": "Bookings whose fare will expire soon.",
+      "perms": [
+        "REPORT_FARE_TIMELIMIT"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_UPCOMING_DEPARTURE",
+      "type": "single",
+      "perm": "REPORT_UPCOMING_DEPARTURE",
+      "g": "reports",
+      "name": "Upcoming departures",
+      "desc": "Trips leaving soon.",
+      "perms": [
+        "REPORT_UPCOMING_DEPARTURE"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_USER_ACTIVITY",
+      "type": "single",
+      "perm": "REPORT_USER_ACTIVITY",
+      "g": "reports",
+      "name": "User statistics",
+      "desc": "Activity numbers for one user.",
+      "perms": [
+        "REPORT_USER_ACTIVITY"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_OFFICE_ACTIVITY",
+      "type": "single",
+      "perm": "REPORT_OFFICE_ACTIVITY",
+      "g": "reports",
+      "name": "Office activity report",
+      "desc": "Activity for each office.",
+      "perms": [
+        "REPORT_OFFICE_ACTIVITY"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_DUPLICATE_BOOKING",
+      "type": "single",
+      "perm": "REPORT_DUPLICATE_BOOKING",
+      "g": "reports",
+      "name": "Duplicate booking report",
+      "desc": "Find passengers booked twice.",
+      "perms": [
+        "REPORT_DUPLICATE_BOOKING"
+      ],
+      "stage": "reports",
+      "order": -1
+    },
+    {
+      "key": "p:REPORT_REQUEST",
+      "type": "single",
+      "perm": "REPORT_REQUEST",
+      "g": "reports",
+      "name": "System logs",
+      "desc": "API request and login logs.",
+      "perms": [
+        "REPORT_REQUEST"
+      ],
+      "stage": "reports",
+      "order": -1
+    }
+  ],
+  "people": [
+    {
+      "id": 1,
+      "first": "Giulia",
+      "last": "Conti",
+      "office": "VIAGGI SOLE SRL",
+      "officeType": "agency",
+      "username": "GCONTI",
+      "name": "Giulia Conti"
+    },
+    {
+      "id": 2,
+      "first": "Marco",
+      "last": "Marino",
+      "office": "AGENZIA MARE BLU",
+      "officeType": "agency",
+      "username": "MMARINO",
+      "name": "Marco Marino"
+    },
+    {
+      "id": 3,
+      "first": "Sara",
+      "last": "De Luca",
+      "office": "ROMA TOUR & TRAVEL",
+      "officeType": "agency",
+      "username": "SDELUCA",
+      "name": "Sara De Luca"
+    },
+    {
+      "id": 4,
+      "first": "Luca",
+      "last": "Pellegrini",
+      "office": "MILANO VIAGGI",
+      "officeType": "agency",
+      "username": "LPELLEGRINI",
+      "name": "Luca Pellegrini"
+    },
+    {
+      "id": 5,
+      "first": "Chiara",
+      "last": "Rinaldi",
+      "office": "POPULAR TRAVELS · MILANO",
+      "officeType": "company",
+      "username": "CRINALDI",
+      "name": "Chiara Rinaldi"
+    },
+    {
+      "id": 6,
+      "first": "Alessandro",
+      "last": "Caruso",
+      "office": "NAPOLI EXPRESS TRAVEL",
+      "officeType": "agency",
+      "username": "ACARUSO",
+      "name": "Alessandro Caruso"
+    },
+    {
+      "id": 7,
+      "first": "Francesca",
+      "last": "Serra",
+      "office": "VIAGGI SOLE SRL",
+      "officeType": "agency",
+      "username": "FSERRA",
+      "name": "Francesca Serra"
+    },
+    {
+      "id": 8,
+      "first": "Davide",
+      "last": "Ferri",
+      "office": "AGENZIA MARE BLU",
+      "officeType": "agency",
+      "username": "DFERRI",
+      "name": "Davide Ferri"
+    },
+    {
+      "id": 9,
+      "first": "Elena",
+      "last": "Lombardi",
+      "office": "ROMA TOUR & TRAVEL",
+      "officeType": "agency",
+      "username": "ELOMBARDI",
+      "name": "Elena Lombardi"
+    },
+    {
+      "id": 10,
+      "first": "Matteo",
+      "last": "Testa",
+      "office": "POPULAR TRAVELS · ROMA",
+      "officeType": "company",
+      "username": "MTESTA",
+      "name": "Matteo Testa"
+    },
+    {
+      "id": 11,
+      "first": "Valentina",
+      "last": "Sala",
+      "office": "LAGUNA HOLIDAYS",
+      "officeType": "agency",
+      "username": "VSALA",
+      "name": "Valentina Sala"
+    },
+    {
+      "id": 12,
+      "first": "Simone",
+      "last": "Bruno",
+      "office": "NAPOLI EXPRESS TRAVEL",
+      "officeType": "agency",
+      "username": "SBRUNO",
+      "name": "Simone Bruno"
+    },
+    {
+      "id": 13,
+      "first": "Laura",
+      "last": "Mariani",
+      "office": "VIAGGI SOLE SRL",
+      "officeType": "agency",
+      "username": "LMARIANI",
+      "name": "Laura Mariani"
+    },
+    {
+      "id": 14,
+      "first": "Andrea",
+      "last": "Longo",
+      "office": "AGENZIA MARE BLU",
+      "officeType": "agency",
+      "username": "ALONGO",
+      "name": "Andrea Longo"
+    },
+    {
+      "id": 15,
+      "first": "Martina",
+      "last": "Galli",
+      "office": "POPULAR TRAVELS · MILANO",
+      "officeType": "company",
+      "username": "MGALLI",
+      "name": "Martina Galli"
+    },
+    {
+      "id": 16,
+      "first": "Paolo",
+      "last": "Costa",
+      "office": "MILANO VIAGGI",
+      "officeType": "agency",
+      "username": "PCOSTA",
+      "name": "Paolo Costa"
+    },
+    {
+      "id": 17,
+      "first": "Federica",
+      "last": "Barbieri",
+      "office": "LAGUNA HOLIDAYS",
+      "officeType": "agency",
+      "username": "FBARBIERI",
+      "name": "Federica Barbieri"
+    },
+    {
+      "id": 18,
+      "first": "Stefano",
+      "last": "Monti",
+      "office": "NAPOLI EXPRESS TRAVEL",
+      "officeType": "agency",
+      "username": "SMONTI",
+      "name": "Stefano Monti"
+    },
+    {
+      "id": 19,
+      "first": "Anna",
+      "last": "Greco",
+      "office": "VIAGGI SOLE SRL",
+      "officeType": "agency",
+      "username": "AGRECO",
+      "name": "Anna Greco"
+    },
+    {
+      "id": 20,
+      "first": "Roberto",
+      "last": "Rizzo",
+      "office": "POPULAR TRAVELS · ROMA",
+      "officeType": "company",
+      "username": "RRIZZO",
+      "name": "Roberto Rizzo"
+    },
+    {
+      "id": 21,
+      "first": "Ilaria",
+      "last": "Gatti",
+      "office": "ROMA TOUR & TRAVEL",
+      "officeType": "agency",
+      "username": "IGATTI",
+      "name": "Ilaria Gatti"
+    },
+    {
+      "id": 22,
+      "first": "Tommaso",
+      "last": "Moretti",
+      "office": "MILANO VIAGGI",
+      "officeType": "agency",
+      "username": "TMORETTI",
+      "name": "Tommaso Moretti"
+    },
+    {
+      "id": 23,
+      "first": "Noemi",
+      "last": "Fontana",
+      "office": "LAGUNA HOLIDAYS",
+      "officeType": "agency",
+      "username": "NFONTANA",
+      "name": "Noemi Fontana"
+    },
+    {
+      "id": 24,
+      "first": "Fabio",
+      "last": "Villa",
+      "office": "NAPOLI EXPRESS TRAVEL",
+      "officeType": "agency",
+      "username": "FVILLA",
+      "name": "Fabio Villa"
+    }
+  ],
+  "base": {
+    "1": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REISSUE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_BOOKING_UPDATE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "OFFICE_CREATE",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_BOOKING",
+      "REPORT_SEARCH",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "2": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_SPLIT",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "LIMIT_LIST",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_BOOKING",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_SEARCH",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "3": [
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REISSUE",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_UPDATE",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REISSUE",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DELETE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_VIEW",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "4": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REISSUE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SPLIT",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_RESHOP",
+      "USER_LIST"
+    ],
+    "5": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_ORDER_VOID",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REFUND",
+      "1A_TICKET_RESHOP",
+      "1A_TICKET_VOID",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_UPDATE",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REFUND",
+      "1F_TICKET_REISSUE",
+      "1F_TICKET_VOID",
+      "AGREEMENT_VIEW",
+      "AIRLINE_DELETE",
+      "AIRLINE_VIEW",
+      "AIRPORT_DELETE",
+      "AIRPORT_UPDATE",
+      "AIRPORT_VIEW",
+      "BANNER_CREATE",
+      "BANNER_STATUS",
+      "BANNER_VIEW",
+      "DEVICE_BLOCK_UNBLOCK",
+      "DOCUMENT_DELETE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_TICKET_ISSUE",
+      "GDS_OFFICE_ASSIGN",
+      "GDS_OFFICE_UPDATE",
+      "INVOICE_UPDATE",
+      "INVOICE_VIEW",
+      "OFFICE_DELETE",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_SEARCH_CONTROL",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PROFILE_REVIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_BOOKING",
+      "REPORT_SEARCH",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REFUND",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_VIEW",
+      "USER_VIEW_AS"
+    ],
+    "6": [
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REISSUE",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "LIMIT_CREATE",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "7": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REISSUE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REISSUE",
+      "1F_TICKET_RESHOP",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_CREATE",
+      "INVOICE_UPDATE",
+      "INVOICE_VIEW",
+      "LIMIT_LIST",
+      "LIMIT_UPDATE",
+      "LIMIT_VIEW",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_SEARCH",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_RESHOP",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "8": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_BOOKING_FLIGHT",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "9": [
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_BOOKING_UPDATE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_REISSUE",
+      "1F_TICKET_RESHOP",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DELETE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_ACTIVITY",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_LIST"
+    ],
+    "10": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_ORDER_VOID",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REFUND",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REFUND",
+      "1F_TICKET_REISSUE",
+      "AGREEMENT_MANAGE",
+      "AGREEMENT_VIEW",
+      "AIRLINE_CREATE",
+      "AIRLINE_DELETE",
+      "AIRLINE_UPDATE",
+      "AIRLINE_VIEW",
+      "AIRPORT_DELETE",
+      "AIRPORT_VIEW",
+      "BANNER_PRIORITY",
+      "BANNER_VIEW",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_VOID",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "GDS_OFFICE_ASSIGN",
+      "GDS_OFFICE_CREATE",
+      "LIMIT_LIST",
+      "LIMIT_UPDATE",
+      "LIMIT_VIEW",
+      "OFFICE_CREATE",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PROFILE_REVIEW",
+      "REPORT_ACTIVITY",
+      "REPORT_BOOKING",
+      "REPORT_DUPLICATE_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_REQUEST",
+      "REPORT_SEARCH",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REFUND",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "TK_TICKET_VOID",
+      "TWO_FACTOR_MANAGE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_PASSWORD_RESET_EMAIL",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "11": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_RESHOP",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_VIEW",
+      "FOP_SELECT",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "OFFICE_CREATE",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_ACTIVITY",
+      "REPORT_BOOKING",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "12": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_QUOTE",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REISSUE",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_UPDATE",
+      "INVOICE_VIEW",
+      "OFFICE_LIST",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "13": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_VIEW",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_ACTIVITY",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "14": [
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_UPDATE",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REISSUE",
+      "1F_TICKET_RESHOP",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SPLIT",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "15": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_ORDER_VOID",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_REISSUE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_BOOKING_UPDATE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REFUND",
+      "1F_TICKET_REISSUE",
+      "AGREEMENT_MANAGE",
+      "AGREEMENT_VIEW",
+      "AIRLINE_VIEW",
+      "AIRPORT_CREATE",
+      "AIRPORT_VIEW",
+      "BANNER_PRIORITY",
+      "BANNER_VIEW",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FOP_SELECT",
+      "FOP_VIEW",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "PROFILE_REVIEW",
+      "REPORT_DUPLICATE_BOOKING",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SPLIT",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_REFUND",
+      "USER_DELETE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW",
+      "USER_VIEW_AS"
+    ],
+    "16": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_UPDATE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REISSUE",
+      "1F_TICKET_RESHOP",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_RETRIVE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "17": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_UPDATE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_UPDATE",
+      "INVOICE_VIEW",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_SEARCH",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "18": [
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_CREATE",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "REPORT_ACTIVITY",
+      "REPORT_FARE_TIMELIMIT",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_RESHOP",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "19": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_INVOICE_MANUAL",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_DELETE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FOP_SELECT",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_UPDATE",
+      "INVOICE_VIEW",
+      "LIMIT_CREATE",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_UPDATE",
+      "PERMISSION_VIEW",
+      "REPORT_BOOKING",
+      "REPORT_OFFICE_ACTIVITY",
+      "REPORT_SEARCH",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "20": [
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SEARCH",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_QUOTE",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_ISSUE",
+      "1F_TICKET_REFUND",
+      "1F_TICKET_RESHOP",
+      "AGREEMENT_VIEW",
+      "AIRLINE_CREATE",
+      "AIRLINE_DELETE",
+      "AIRLINE_VIEW",
+      "AIRPORT_DELETE",
+      "AIRPORT_UPDATE",
+      "AIRPORT_VIEW",
+      "BANNER_CREATE",
+      "BANNER_VIEW",
+      "DOCUMENT_DELETE",
+      "DOCUMENT_VIEW",
+      "FOP_DELETE",
+      "FOP_UPDATE",
+      "FOP_VIEW",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_VOID",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_BOOKING_UPDATE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "GDS_OFFICE_ASSIGN",
+      "LIMIT_CREATE",
+      "LIMIT_LIST",
+      "LIMIT_UPDATE",
+      "LIMIT_VIEW",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_DELETE",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_REQUEST",
+      "REPORT_UPCOMING_DEPARTURE",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_VOID",
+      "USER_DELETE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "21": [
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_RESHOP",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_BOOKING_ANCILLARY_REMOVE",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_BOOKING_UPDATE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "INVOICE_VIEW",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "NEXI_PAY_AND_ISSUE_TICKET",
+      "OFFICE_LIST",
+      "OFFICE_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_ACTIVITY",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_UPDATE",
+      "TK_INVOICE_MANUAL",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CALENDAR",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "22": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_SEARCH_CALENDAR",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_RESHOP",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_DOWNLOAD",
+      "DOCUMENT_VIEW",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "INVOICE_VIEW",
+      "LIMIT_CREATE",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_LIST",
+      "OFFICE_MARGIN",
+      "OFFICE_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_ACTIVITY",
+      "REPORT_SEARCH",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_REQUOTE",
+      "TK_BOOKING_RETRIVE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_ISSUE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ],
+    "23": [
+      "1A_BOOKING_CANCEL",
+      "1A_BOOKING_FLIGHT",
+      "1A_BOOKING_RETRIVE",
+      "1A_ORDER_CANCEL",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_ORDER_ISSUE",
+      "1A_ORDER_RETRIEVE",
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT",
+      "1A_SEARCH_UPSELL",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_RETRIVE",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CALENDAR",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FARE_RULES",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_REISSUE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_VIEW",
+      "FZ_ANCILLARY_SEAT_ADD",
+      "FZ_BOOKING_CANCEL",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FARE_RULES",
+      "FZ_SEARCH_FLIGHT",
+      "FZ_TICKET_ISSUE",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_INACTIVE",
+      "OFFICE_LIST",
+      "OFFICE_UPDATE",
+      "OFFICE_VIEW",
+      "PAYMENTSLIP_LIST",
+      "PAYMENTSLIP_UPLOAD",
+      "PAYMENTSLIP_VIEW",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "PROFILE_UPGRADE",
+      "REPORT_BOOKING",
+      "REPORT_USER_ACTIVITY",
+      "TK_BOOKING_CANCEL",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_UPDATE",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_REISSUE",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_INACTIVE",
+      "USER_LIST",
+      "USER_VIEW"
+    ],
+    "24": [
+      "1A_BOOKING_REQUOTE",
+      "1A_BOOKING_RETRIVE",
+      "1A_BOOKING_SPLIT",
+      "1A_BOOKING_UPDATE",
+      "1A_ORDER_CONFIRM",
+      "1A_ORDER_CREATE",
+      "1A_REBOOK_CONFIRM",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP",
+      "1A_REPORT_SALES",
+      "1A_SEARCH_FARE_RULES",
+      "1A_SEARCH_FLIGHT",
+      "1A_TICKET_ISSUE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP",
+      "1F_BOOKING_CANCEL",
+      "1F_BOOKING_FLIGHT",
+      "1F_BOOKING_REQUOTE",
+      "1F_BOOKING_RETRIVE",
+      "1F_BOOKING_SPLIT",
+      "1F_BOOKING_UPDATE",
+      "1F_INVOICE_MANUAL",
+      "1F_REBOOK_CONFIRM",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP",
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT",
+      "1F_TICKET_CHANGE",
+      "1F_TICKET_REISSUE",
+      "BOOKING_RETRIEVE_OUTSIDE",
+      "DOCUMENT_UPDATE",
+      "DOCUMENT_UPLOAD",
+      "DOCUMENT_VIEW",
+      "FOP_SELECT",
+      "FZ_ANCILLARY_BAGGAGE_ADD",
+      "FZ_ANCILLARY_MEAL_ADD",
+      "FZ_BOOKING_FLIGHT",
+      "FZ_BOOKING_REQUOTE",
+      "FZ_BOOKING_RETRIVE",
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT",
+      "G9_ANCILLARY_BAGGAGE_ADD",
+      "G9_ANCILLARY_MEAL_ADD",
+      "G9_ANCILLARY_SEAT_ADD",
+      "G9_BOOKING_FLIGHT",
+      "G9_BOOKING_RETRIVE",
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT",
+      "G9_TICKET_ISSUE",
+      "INVOICE_VIEW",
+      "LIMIT_LIST",
+      "LIMIT_VIEW",
+      "OFFICE_LIST",
+      "PERMISSION_ASSIGN",
+      "PERMISSION_LIST",
+      "PERMISSION_VIEW",
+      "REPORT_ACTIVITY",
+      "REPORT_BOOKING",
+      "REPORT_FARE_TIMELIMIT",
+      "REPORT_UPCOMING_DEPARTURE",
+      "TK_BOOKING_FLIGHT",
+      "TK_BOOKING_RETRIVE",
+      "TK_BOOKING_SEARCH",
+      "TK_BOOKING_SPLIT",
+      "TK_REBOOK_CONFIRM",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP",
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FARE_RULES",
+      "TK_SEARCH_FLIGHT",
+      "TK_TICKET_RESHOP",
+      "USER_CREATE",
+      "USER_LIST",
+      "USER_UPDATE",
+      "USER_VIEW"
+    ]
+  },
+  "req": {
+    "1A_SEARCH_CONFIRM": [
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1A_BOOKING_FLIGHT": [
+      "1A_SEARCH_CONFIRM",
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1A_REBOOK_RESHOP": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_REBOOK_QUOTE": [
+      "1A_BOOKING_RETRIVE",
+      "1A_REBOOK_RESHOP"
+    ],
+    "1A_REBOOK_CONFIRM": [
+      "1A_BOOKING_RETRIVE",
+      "1A_REBOOK_QUOTE",
+      "1A_REBOOK_RESHOP"
+    ],
+    "1A_TICKET_ISSUE": [
+      "1A_BOOKING_RETRIVE",
+      "1A_TICKET_QUOTE"
+    ],
+    "1A_TICKET_RESHOP": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_TICKET_REISSUE": [
+      "1A_BOOKING_RETRIVE",
+      "1A_TICKET_QUOTE",
+      "1A_TICKET_RESHOP"
+    ],
+    "1A_ORDER_CONFIRM": [
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1A_ORDER_CREATE": [
+      "1A_ORDER_CONFIRM",
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1F_SEARCH_FLIGHT": [],
+    "1F_SEARCH_CONFIRM": [
+      "1F_SEARCH_FLIGHT"
+    ],
+    "1F_BOOKING_FLIGHT": [
+      "1F_SEARCH_CONFIRM",
+      "1F_SEARCH_FLIGHT"
+    ],
+    "1F_REBOOK_RESHOP": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_REBOOK_QUOTE": [
+      "1F_BOOKING_RETRIVE",
+      "1F_REBOOK_RESHOP"
+    ],
+    "1F_REBOOK_CONFIRM": [
+      "1F_BOOKING_RETRIVE",
+      "1F_REBOOK_QUOTE",
+      "1F_REBOOK_RESHOP"
+    ],
+    "1F_TICKET_REISSUE": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_TICKET_CHANGE": [
+      "1F_BOOKING_RETRIVE",
+      "1F_TICKET_REISSUE"
+    ],
+    "TK_SEARCH_FLIGHT": [],
+    "TK_SEARCH_CONFIRM": [
+      "TK_SEARCH_FLIGHT"
+    ],
+    "TK_BOOKING_FLIGHT": [
+      "TK_SEARCH_CONFIRM",
+      "TK_SEARCH_FLIGHT"
+    ],
+    "TK_REBOOK_RESHOP": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_REBOOK_QUOTE": [
+      "TK_BOOKING_RETRIVE",
+      "TK_REBOOK_RESHOP"
+    ],
+    "TK_REBOOK_CONFIRM": [
+      "TK_BOOKING_RETRIVE",
+      "TK_REBOOK_QUOTE",
+      "TK_REBOOK_RESHOP"
+    ],
+    "TK_TICKET_RESHOP": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_TICKET_QUOTE": [
+      "TK_BOOKING_RETRIVE",
+      "TK_TICKET_RESHOP"
+    ],
+    "TK_TICKET_REISSUE": [
+      "TK_BOOKING_RETRIVE",
+      "TK_TICKET_QUOTE",
+      "TK_TICKET_RESHOP"
+    ],
+    "FZ_SEARCH_FLIGHT": [],
+    "FZ_SEARCH_CONFIRM": [
+      "FZ_SEARCH_FLIGHT"
+    ],
+    "FZ_BOOKING_FLIGHT": [
+      "FZ_SEARCH_CONFIRM",
+      "FZ_SEARCH_FLIGHT"
+    ],
+    "G9_SEARCH_FLIGHT": [],
+    "G9_SEARCH_CONFIRM": [
+      "G9_SEARCH_FLIGHT"
+    ],
+    "G9_BOOKING_FLIGHT": [
+      "G9_SEARCH_CONFIRM",
+      "G9_SEARCH_FLIGHT"
+    ],
+    "1A_BOOKING_CANCEL": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_BOOKING_SPLIT": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_BOOKING_REQUOTE": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_BOOKING_UPDATE": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_TICKET_REFUND": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_TICKET_VOID": [
+      "1A_BOOKING_RETRIVE"
+    ],
+    "1A_SEARCH_CALENDAR": [
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1A_SEARCH_FARE_RULES": [
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1A_SEARCH_UPSELL": [
+      "1A_SEARCH_FLIGHT"
+    ],
+    "1F_BOOKING_CANCEL": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_BOOKING_SPLIT": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_BOOKING_REQUOTE": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_BOOKING_UPDATE": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_TICKET_ISSUE": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_TICKET_REFUND": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_TICKET_VOID": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_TICKET_RESHOP": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_INVOICE_MANUAL": [
+      "1F_BOOKING_RETRIVE"
+    ],
+    "1F_SEARCH_CALENDAR": [
+      "1F_SEARCH_FLIGHT"
+    ],
+    "1F_SEARCH_FARE_RULES": [
+      "1F_SEARCH_FLIGHT"
+    ],
+    "TK_BOOKING_CANCEL": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_BOOKING_SPLIT": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_BOOKING_REQUOTE": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_BOOKING_UPDATE": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_TICKET_ISSUE": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_TICKET_REFUND": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_TICKET_VOID": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_INVOICE_MANUAL": [
+      "TK_BOOKING_RETRIVE"
+    ],
+    "TK_SEARCH_CALENDAR": [
+      "TK_SEARCH_FLIGHT"
+    ],
+    "TK_SEARCH_FARE_RULES": [
+      "TK_SEARCH_FLIGHT"
+    ],
+    "FZ_BOOKING_CANCEL": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_BOOKING_REQUOTE": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_BOOKING_UPDATE": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_BOOKING_ANCILLARY_REMOVE": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_ANCILLARY_BAGGAGE_ADD": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_ANCILLARY_MEAL_ADD": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_ANCILLARY_SEAT_ADD": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_TICKET_ISSUE": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_TICKET_VOID": [
+      "FZ_BOOKING_RETRIVE"
+    ],
+    "FZ_SEARCH_FARE_RULES": [
+      "FZ_SEARCH_FLIGHT"
+    ],
+    "G9_BOOKING_UPDATE": [
+      "G9_BOOKING_RETRIVE"
+    ],
+    "G9_ANCILLARY_BAGGAGE_ADD": [
+      "G9_BOOKING_RETRIVE"
+    ],
+    "G9_ANCILLARY_MEAL_ADD": [
+      "G9_BOOKING_RETRIVE"
+    ],
+    "G9_ANCILLARY_SEAT_ADD": [
+      "G9_BOOKING_RETRIVE"
+    ],
+    "G9_TICKET_ISSUE": [
+      "G9_BOOKING_RETRIVE"
+    ],
+    "1A_ORDER_CANCEL": [
+      "1A_ORDER_RETRIEVE"
+    ],
+    "1A_ORDER_VOID": [
+      "1A_ORDER_RETRIEVE"
+    ],
+    "1A_ORDER_ISSUE": [
+      "1A_ORDER_RETRIEVE"
+    ],
+    "NEXI_PAY_AND_ISSUE_TICKET": [
+      "1A_TICKET_ISSUE"
+    ],
+    "USER_VIEW": [
+      "USER_LIST"
+    ],
+    "USER_CREATE": [
+      "USER_VIEW"
+    ],
+    "USER_UPDATE": [
+      "USER_VIEW"
+    ],
+    "USER_DELETE": [
+      "USER_VIEW"
+    ],
+    "USER_INACTIVE": [
+      "USER_VIEW"
+    ],
+    "OFFICE_VIEW": [
+      "OFFICE_LIST"
+    ],
+    "OFFICE_CREATE": [
+      "OFFICE_VIEW"
+    ],
+    "OFFICE_UPDATE": [
+      "OFFICE_VIEW"
+    ],
+    "OFFICE_DELETE": [
+      "OFFICE_VIEW"
+    ],
+    "OFFICE_INACTIVE": [
+      "OFFICE_VIEW"
+    ],
+    "PAYMENTSLIP_VIEW": [
+      "PAYMENTSLIP_LIST"
+    ],
+    "PAYMENTSLIP_DELETE": [
+      "PAYMENTSLIP_VIEW"
+    ],
+    "PAYMENTSLIP_UPLOAD": [
+      "PAYMENTSLIP_VIEW"
+    ],
+    "LIMIT_VIEW": [
+      "LIMIT_LIST"
+    ],
+    "LIMIT_CREATE": [
+      "LIMIT_VIEW"
+    ],
+    "LIMIT_UPDATE": [
+      "LIMIT_VIEW"
+    ],
+    "ROLE_VIEW": [
+      "ROLE_LIST"
+    ],
+    "ROLE_CREATE": [
+      "ROLE_VIEW"
+    ],
+    "ROLE_UPDATE": [
+      "ROLE_VIEW"
+    ],
+    "ROLE_DELETE": [
+      "ROLE_VIEW"
+    ],
+    "ROLE_ASSIGN": [
+      "ROLE_VIEW"
+    ],
+    "PERMISSION_VIEW": [
+      "PERMISSION_LIST"
+    ],
+    "PERMISSION_UPDATE": [
+      "PERMISSION_ASSIGN",
+      "PERMISSION_VIEW"
+    ],
+    "PERMISSION_ASSIGN": [
+      "PERMISSION_VIEW"
+    ],
+    "DOCUMENT_UPDATE": [
+      "DOCUMENT_VIEW"
+    ],
+    "DOCUMENT_DELETE": [
+      "DOCUMENT_VIEW"
+    ],
+    "DOCUMENT_UPLOAD": [
+      "DOCUMENT_VIEW"
+    ],
+    "DOCUMENT_DOWNLOAD": [
+      "DOCUMENT_VIEW"
+    ],
+    "INVOICE_CREATE": [
+      "INVOICE_VIEW"
+    ],
+    "INVOICE_UPDATE": [
+      "INVOICE_VIEW"
+    ],
+    "FOP_CREATE": [
+      "FOP_VIEW"
+    ],
+    "FOP_UPDATE": [
+      "FOP_VIEW"
+    ],
+    "FOP_DELETE": [
+      "FOP_VIEW"
+    ],
+    "BANNER_CREATE": [
+      "BANNER_VIEW"
+    ],
+    "BANNER_DELETE": [
+      "BANNER_VIEW"
+    ],
+    "BANNER_STATUS": [
+      "BANNER_VIEW"
+    ],
+    "BANNER_PRIORITY": [
+      "BANNER_VIEW"
+    ],
+    "AIRLINE_CREATE": [
+      "AIRLINE_VIEW"
+    ],
+    "AIRLINE_UPDATE": [
+      "AIRLINE_VIEW"
+    ],
+    "AIRLINE_DELETE": [
+      "AIRLINE_VIEW"
+    ],
+    "AIRPORT_CREATE": [
+      "AIRPORT_VIEW"
+    ],
+    "AIRPORT_UPDATE": [
+      "AIRPORT_VIEW"
+    ],
+    "AIRPORT_DELETE": [
+      "AIRPORT_VIEW"
+    ],
+    "USER_PASSWORD_RESET_EMAIL": [
+      "USER_VIEW"
+    ],
+    "USER_VIEW_AS": [
+      "USER_VIEW"
+    ],
+    "DEVICE_BLOCK_UNBLOCK": [
+      "USER_VIEW"
+    ],
+    "TWO_FACTOR_MANAGE": [
+      "USER_VIEW"
+    ],
+    "OFFICE_MARGIN": [
+      "OFFICE_VIEW"
+    ],
+    "OFFICE_SEARCH_CONTROL": [
+      "OFFICE_VIEW"
+    ],
+    "GDS_OFFICE_ASSIGN": [
+      "OFFICE_VIEW"
+    ],
+    "GDS_OFFICE_UPDATE": [
+      "GDS_OFFICE_ASSIGN"
+    ],
+    "AGREEMENT_MANAGE": [
+      "AGREEMENT_VIEW"
+    ]
+  },
+  "company": [
+    "1A_ORDER_VOID",
+    "1A_TICKET_REFUND",
+    "1A_TICKET_VOID",
+    "1F_TICKET_REFUND",
+    "1F_TICKET_VOID",
+    "AGREEMENT_MANAGE",
+    "AGREEMENT_VIEW",
+    "AIRLINE_CREATE",
+    "AIRLINE_DELETE",
+    "AIRLINE_UPDATE",
+    "AIRLINE_VIEW",
+    "AIRPORT_CREATE",
+    "AIRPORT_DELETE",
+    "AIRPORT_UPDATE",
+    "AIRPORT_VIEW",
+    "BANNER_CREATE",
+    "BANNER_DELETE",
+    "BANNER_PRIORITY",
+    "BANNER_STATUS",
+    "BANNER_VIEW",
+    "DEVICE_BLOCK_UNBLOCK",
+    "FOP_CREATE",
+    "FOP_DELETE",
+    "FOP_UPDATE",
+    "FOP_VIEW",
+    "FZ_TICKET_VOID",
+    "GDS_OFFICE_ASSIGN",
+    "GDS_OFFICE_CREATE",
+    "GDS_OFFICE_UPDATE",
+    "OFFICE_DELETE",
+    "OFFICE_SEARCH_CONTROL",
+    "PAYMENTSLIP_DELETE",
+    "PROFILE_REVIEW",
+    "REPORT_DUPLICATE_BOOKING",
+    "REPORT_REQUEST",
+    "ROLE_ASSIGN",
+    "ROLE_CREATE",
+    "ROLE_DELETE",
+    "ROLE_LIST",
+    "ROLE_UPDATE",
+    "ROLE_VIEW",
+    "TK_TICKET_REFUND",
+    "TK_TICKET_VOID",
+    "TWO_FACTOR_MANAGE",
+    "USER_DELETE",
+    "USER_PASSWORD_RESET_EMAIL",
+    "USER_VIEW_AS"
+  ],
+  "newPerms": [
+    "FZ_ANCILLARY_BAGGAGE_ADD",
+    "FZ_ANCILLARY_MEAL_ADD",
+    "FZ_ANCILLARY_SEAT_ADD",
+    "G9_ANCILLARY_BAGGAGE_ADD",
+    "G9_ANCILLARY_MEAL_ADD",
+    "G9_ANCILLARY_SEAT_ADD"
+  ],
+  "gdsLabels": {
+    "SEARCH_FLIGHT": [
+      "Search flights",
+      "Search for flights and see fares."
+    ],
+    "SEARCH_CALENDAR": [
+      "Fare calendar",
+      "Compare prices on nearby dates."
+    ],
+    "SEARCH_CONFIRM": [
+      "Confirm price & seats",
+      "Check the final price and seats before booking."
+    ],
+    "SEARCH_FARE_RULES": [
+      "Read fare rules",
+      "See baggage, change and refund rules of a fare."
+    ],
+    "SEARCH_UPSELL": [
+      "See higher fare options",
+      "Show better fare types for the same flight."
+    ],
+    "BOOKING_FLIGHT": [
+      "Create the booking",
+      "Save the booking for the passengers."
+    ],
+    "BOOKING_SEARCH": [
+      "Search the booking list",
+      "Look up bookings in the list."
+    ],
+    "BOOKING_RETRIVE": [
+      "Open a booking",
+      "Open a booking by its reference. Most booking actions need this."
+    ],
+    "BOOKING_UPDATE": [
+      "Edit passenger details",
+      "Add passport details or accept a new price."
+    ],
+    "BOOKING_SPLIT": [
+      "Split a booking",
+      "Move some passengers into a separate booking."
+    ],
+    "BOOKING_REQUOTE": [
+      "Get a new price for a booking",
+      "Check today's price for a booking that isn't ticketed."
+    ],
+    "BOOKING_CANCEL": [
+      "Cancel a booking",
+      "Cancel a booking before it is ticketed."
+    ],
+    "BOOKING_ANCILLARY_REMOVE": [
+      "Remove extras",
+      "Take extras off a booking."
+    ],
+    "ANCILLARY_BAGGAGE_ADD": [
+      "Baggage",
+      "Add extra checked bags."
+    ],
+    "ANCILLARY_MEAL_ADD": [
+      "Meal",
+      "Add a meal for a passenger."
+    ],
+    "ANCILLARY_SEAT_ADD": [
+      "Seat",
+      "Choose or change a seat."
+    ],
+    "ORDER_CONFIRM": [
+      "Confirm price & seats",
+      "Check the final price and seats before booking."
+    ],
+    "ORDER_CREATE": [
+      "Create the booking",
+      "Save the booking for the passengers."
+    ],
+    "ORDER_ISSUE": [
+      "Issue the ticket",
+      "Turn a booking into a paid ticket."
+    ],
+    "ORDER_RETRIEVE": [
+      "Open a booking",
+      "Open a booking by its reference. Most booking actions need this."
+    ],
+    "ORDER_CANCEL": [
+      "Cancel a booking",
+      "Cancel a booking before it is ticketed."
+    ],
+    "ORDER_VOID": [
+      "Cancel a ticket the same day (void)",
+      "Cancel a ticket on the day it was issued, with no fee."
+    ],
+    "REBOOK_RESHOP": [
+      "Find new flights",
+      "Search other flights for a booking that isn't ticketed."
+    ],
+    "REBOOK_QUOTE": [
+      "Price the change",
+      "See the price difference for the new flights."
+    ],
+    "REBOOK_CONFIRM": [
+      "Confirm the change",
+      "Move the booking to the new flights."
+    ],
+    "TICKET_QUOTE": [
+      "See the ticket price",
+      "Calculate the price before issuing or changing a ticket."
+    ],
+    "TICKET_ISSUE": [
+      "Issue the ticket",
+      "Turn a booking into a paid ticket."
+    ],
+    "TICKET_RESHOP": [
+      "Check if a ticket can be changed",
+      "Check the rules and search new flights for an issued ticket."
+    ],
+    "TICKET_REISSUE": [
+      "Issue the changed ticket",
+      "Issue the new ticket for the changed trip."
+    ],
+    "TICKET_CHANGE": [
+      "Apply the change & issue",
+      "Apply the flight change and issue the new ticket."
+    ],
+    "TICKET_REFUND": [
+      "Refund a ticket",
+      "Start and process a ticket refund."
+    ],
+    "TICKET_VOID": [
+      "Cancel a ticket the same day (void)",
+      "Cancel a ticket on the day it was issued, with no fee."
+    ],
+    "REPORT_SALES": [
+      "Sales report",
+      "See ticket sales for this system."
+    ],
+    "INVOICE_MANUAL": [
+      "Manual invoices",
+      "Create invoices for bookings by hand."
+    ]
+  },
+  "codeLabels": {
+    "1F_TICKET_REISSUE": [
+      "Check if a ticket can be changed",
+      "Check the rules and search new flights for an issued ticket."
+    ],
+    "1F_TICKET_CHANGE": [
+      "Issue the changed ticket",
+      "Issue the new ticket for the changed trip."
+    ],
+    "NEXI_PAY_AND_ISSUE_TICKET": [
+      "Pay by card (Nexi) and issue",
+      "Pay with a card through Nexi and issue the ticket."
+    ],
+    "BOOKING_RETRIEVE_OUTSIDE": [
+      "Open bookings made outside the portal",
+      "Open a booking made directly in the booking system."
+    ],
+    "USER_LIST": [
+      "See list",
+      "See the list of users."
+    ],
+    "USER_VIEW": [
+      "Open",
+      "Open a user's details."
+    ],
+    "USER_CREATE": [
+      "Add",
+      "Create a new login."
+    ],
+    "USER_UPDATE": [
+      "Edit",
+      "Change a user's details."
+    ],
+    "USER_INACTIVE": [
+      "Deactivate",
+      "Switch a login off."
+    ],
+    "USER_DELETE": [
+      "Delete",
+      "Remove a login for good."
+    ],
+    "USER_PASSWORD_RESET_EMAIL": [
+      "Password reset",
+      "Email a link to set a new password."
+    ],
+    "USER_VIEW_AS": [
+      "View as user",
+      "See the portal as that user."
+    ],
+    "DEVICE_BLOCK_UNBLOCK": [
+      "Block devices",
+      "Block or unblock a device."
+    ],
+    "TWO_FACTOR_MANAGE": [
+      "Two-step login",
+      "Turn two-step login on or off."
+    ],
+    "OFFICE_LIST": [
+      "See list",
+      "See the list of offices."
+    ],
+    "OFFICE_VIEW": [
+      "Open",
+      "Open an office's details."
+    ],
+    "OFFICE_CREATE": [
+      "Add",
+      "Create a new office."
+    ],
+    "OFFICE_UPDATE": [
+      "Edit",
+      "Change an office's details."
+    ],
+    "OFFICE_INACTIVE": [
+      "Deactivate",
+      "Switch an office off."
+    ],
+    "OFFICE_DELETE": [
+      "Delete",
+      "Remove an office for good."
+    ],
+    "OFFICE_MARGIN": [
+      "Markup",
+      "Set the markup an office adds to fares."
+    ],
+    "OFFICE_SEARCH_CONTROL": [
+      "Search access",
+      "Choose who may search flights."
+    ],
+    "GDS_OFFICE_ASSIGN": [
+      "Link PCC",
+      "Link an office to a booking-system ID (PCC)."
+    ],
+    "GDS_OFFICE_CREATE": [
+      "Add PCC",
+      "Create a booking-system ID."
+    ],
+    "GDS_OFFICE_UPDATE": [
+      "Edit PCC",
+      "Change an office's booking-system ID."
+    ],
+    "DOCUMENT_VIEW": [
+      "Open",
+      "See an office's documents."
+    ],
+    "DOCUMENT_UPLOAD": [
+      "Upload",
+      "Upload documents."
+    ],
+    "DOCUMENT_DOWNLOAD": [
+      "Download",
+      "Download documents."
+    ],
+    "DOCUMENT_UPDATE": [
+      "Edit",
+      "Change documents."
+    ],
+    "DOCUMENT_DELETE": [
+      "Delete",
+      "Delete documents."
+    ],
+    "PROFILE_UPGRADE": [
+      "Fill in profile",
+      "Open and send the agency profile form."
+    ],
+    "PROFILE_REVIEW": [
+      "Review profiles",
+      "Approve or reject agency profile changes."
+    ],
+    "AGREEMENT_VIEW": [
+      "See agreements",
+      "See agreement templates and history."
+    ],
+    "AGREEMENT_MANAGE": [
+      "Send agreements",
+      "Write templates and send agreements to sign."
+    ],
+    "REPORT_BOOKING": [
+      "Booking report",
+      "See and export bookings."
+    ],
+    "REPORT_SEARCH": [
+      "Search report",
+      "See the flight searches made."
+    ],
+    "REPORT_ACTIVITY": [
+      "Daily activity report",
+      "See what happened today."
+    ],
+    "REPORT_FARE_TIMELIMIT": [
+      "Fare time-limit report",
+      "Bookings whose fare will expire soon."
+    ],
+    "REPORT_UPCOMING_DEPARTURE": [
+      "Upcoming departures",
+      "Trips leaving soon."
+    ],
+    "REPORT_USER_ACTIVITY": [
+      "User statistics",
+      "Activity numbers for one user."
+    ],
+    "REPORT_OFFICE_ACTIVITY": [
+      "Office activity report",
+      "Activity for each office."
+    ],
+    "REPORT_DUPLICATE_BOOKING": [
+      "Duplicate booking report",
+      "Find passengers booked twice."
+    ],
+    "REPORT_REQUEST": [
+      "System logs",
+      "API request and login logs."
+    ],
+    "AIRLINE_VIEW": [
+      "Open",
+      "See airlines."
+    ],
+    "AIRLINE_CREATE": [
+      "Add",
+      "Add an airline."
+    ],
+    "AIRLINE_UPDATE": [
+      "Edit",
+      "Change an airline."
+    ],
+    "AIRLINE_DELETE": [
+      "Delete",
+      "Delete an airline."
+    ],
+    "AIRPORT_VIEW": [
+      "Open",
+      "See airports."
+    ],
+    "AIRPORT_CREATE": [
+      "Add",
+      "Add an airport."
+    ],
+    "AIRPORT_UPDATE": [
+      "Edit",
+      "Change an airport."
+    ],
+    "AIRPORT_DELETE": [
+      "Delete",
+      "Delete an airport."
+    ],
+    "BANNER_VIEW": [
+      "Open",
+      "See banners."
+    ],
+    "BANNER_CREATE": [
+      "Add",
+      "Upload a banner."
+    ],
+    "BANNER_STATUS": [
+      "On / off",
+      "Show or hide a banner."
+    ],
+    "BANNER_PRIORITY": [
+      "Reorder",
+      "Change which banner shows first."
+    ],
+    "BANNER_DELETE": [
+      "Delete",
+      "Delete a banner."
+    ],
+    "FOP_VIEW": [
+      "Open",
+      "See payment methods."
+    ],
+    "FOP_CREATE": [
+      "Add",
+      "Add a payment method."
+    ],
+    "FOP_UPDATE": [
+      "Reorder",
+      "Change the order of payment methods."
+    ],
+    "FOP_DELETE": [
+      "Delete",
+      "Remove a payment method."
+    ],
+    "FOP_SELECT": [
+      "Choose at ticketing",
+      "Pick how a ticket is paid when issuing it."
+    ],
+    "INVOICE_VIEW": [
+      "Balance & statement",
+      "Open the balance and account statement."
+    ],
+    "INVOICE_CREATE": [
+      "Create",
+      "Create invoices."
+    ],
+    "INVOICE_UPDATE": [
+      "Edit",
+      "Change invoices."
+    ],
+    "LIMIT_LIST": [
+      "See list",
+      "See the list of credit limits."
+    ],
+    "LIMIT_VIEW": [
+      "Open",
+      "See an office's credit limit."
+    ],
+    "LIMIT_CREATE": [
+      "Add",
+      "Set a credit limit."
+    ],
+    "LIMIT_UPDATE": [
+      "Edit",
+      "Change a credit limit."
+    ],
+    "PAYMENTSLIP_LIST": [
+      "See list",
+      "See payment slips."
+    ],
+    "PAYMENTSLIP_VIEW": [
+      "Open",
+      "Open a payment slip."
+    ],
+    "PAYMENTSLIP_UPLOAD": [
+      "Upload",
+      "Upload a payment slip."
+    ],
+    "PAYMENTSLIP_DELETE": [
+      "Delete",
+      "Delete a payment slip."
+    ],
+    "PERMISSION_LIST": [
+      "See list",
+      "See the list of permissions."
+    ],
+    "PERMISSION_VIEW": [
+      "Open",
+      "See which permissions an office has."
+    ],
+    "PERMISSION_ASSIGN": [
+      "Use this page",
+      "Open Mass Permission and load people."
+    ],
+    "PERMISSION_UPDATE": [
+      "Save changes",
+      "Save changes on this page."
+    ],
+    "ROLE_LIST": [
+      "See list",
+      "Old role system. Not used."
+    ],
+    "ROLE_VIEW": [
+      "Open",
+      "Old role system. Not used."
+    ],
+    "ROLE_CREATE": [
+      "Add",
+      "Old role system. Not used."
+    ],
+    "ROLE_UPDATE": [
+      "Edit",
+      "Old role system. Not used."
+    ],
+    "ROLE_ASSIGN": [
+      "Assign",
+      "Old role system. Not used."
+    ],
+    "ROLE_DELETE": [
+      "Delete",
+      "Old role system. Not used."
+    ]
+  }
+}
